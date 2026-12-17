@@ -1,0 +1,21 @@
+{
+  "split": "train",
+  "trajectories": 3553,
+  "aligned": 3449,
+  "alignment_rate": 0.9707289614410357,
+  "transitions": 20114,
+  "transitions_by_action": {
+    "GotoLocation": 10048,
+    "PickupObject": 4233,
+    "ToggleObject": 303,
+    "PutObject": 3930,
+    "CleanObject": 622,
+    "CoolObject": 531,
+    "HeatObject": 447
+  },
+  "failures": {
+    "AlignmentError: command not admissible:": 73,
+    "AlignmentError: cannot find container": 26,
+    "AlignmentError: cannot go to": 5
+  }
+}

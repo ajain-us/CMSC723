@@ -1,0 +1,21 @@
+{
+  "split": "valid_seen",
+  "trajectories": 140,
+  "aligned": 134,
+  "alignment_rate": 0.9571428571428572,
+  "transitions": 758,
+  "transitions_by_action": {
+    "GotoLocation": 379,
+    "PickupObject": 157,
+    "ToggleObject": 13,
+    "PutObject": 144,
+    "CleanObject": 26,
+    "CoolObject": 24,
+    "HeatObject": 15
+  },
+  "failures": {
+    "AlignmentError: command not admissible:": 4,
+    "AlignmentError: cannot find container": 1,
+    "AlignmentError: cannot go to": 1
+  }
+}

@@ -1,0 +1,32 @@
+# Time-boxed settings for one RTX 5080 (16 GB) on Windows, used by scripts/run_all.ps1.
+# Total GPU time is roughly 2-3 hours after the images are in place.
+base: default.yaml
+
+paths:
+  images_root: data/alfred/full_2.1.0
+
+encoder:
+  batch_size: 128
+
+describer:
+  lm: Qwen/Qwen2.5-0.5B
+  lm_train: lora
+  epochs: 2              # ~22k unique frames per epoch
+  batch_size: 16         # 32 overflowed 16 GB (spilled to shared sysmem, ~3 s/step); see runs/CHANGES.md
+  eval_gen_batches: 2
+
+reasoner:
+  backend: hf            # vLLM does not run on Windows
+  model: Qwen/Qwen2.5-3B-Instruct   # 7B in bf16 does not leave room on 16 GB
+  batch_size: 16         # 32 OOMed on the long 'global' prompts while sharing the GPU
+  n_shots: 7             # one shot per ALFRED action type (was 4); see runs/CHANGES.md
+  shots: rich            # was 'first'; chosen on held-out train trajectories
+  prompt: v1             # original system prompt
+
+predictor:
+  epochs: 20
+  batch_size: 64
+
+train:
+  num_workers: 4
+  log_every: 100

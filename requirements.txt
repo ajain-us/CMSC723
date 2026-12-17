@@ -1,0 +1,18 @@
+# core
+torch>=2.2
+transformers>=4.45
+peft>=0.12
+accelerate>=0.33
+numpy
+pillow
+pyyaml
+tqdm
+
+# data alignment (step 1): ALFWorld + TextWorld with the PDDL backend
+alfworld>=0.4
+textworld[pddl]>=1.6.1
+
+# optional
+# vllm>=0.6        # fast Reasoner inference (Linux + CUDA)
+# wandb            # experiment tracking (set wandb.enabled=true)
+# pytest           # tests

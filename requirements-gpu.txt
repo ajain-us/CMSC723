@@ -1,0 +1,11 @@
+# Everything needed for steps 1b-6 (install PyTorch first, with the CUDA build for your GPU).
+# Step 1 (alignment) also needs alfworld + textworld[pddl], which do not install on Windows;
+# its output is already in data/transitions/.
+transformers>=4.45
+peft>=0.12
+accelerate>=0.33
+numpy
+pillow
+pyyaml
+tqdm
+pytest

@@ -1,0 +1,21 @@
+# Offline smoke test on the synthetic household (no downloads, CPU, ~minutes).
+base: default.yaml
+
+paths:
+  images_root: /tmp/langwm_smoke/images
+  transitions: /tmp/langwm_smoke/transitions
+  latents: /tmp/langwm_smoke/latents
+  describer_out: /tmp/langwm_smoke/runs/describer
+  reasoner_out: /tmp/langwm_smoke/runs/reasoner
+  predictor_out: /tmp/langwm_smoke/runs/predictor
+  eval_out: /tmp/langwm_smoke/runs/eval
+
+encoder: {tiny: true, image_size: 64, batch_size: 32}
+describer: {tiny: true, lm_train: full, lr: 2.0e-3, epochs: 6, batch_size: 32, n_queries: 8,
+            resampler_layers: 1, max_text_len: 64, eval_gen_batches: 2}
+reasoner: {backend: oracle, batch_size: 64}
+delta_encoder: {backend: bow, d_cond: 64}
+predictor: {d_model: 64, depth: 2, heads: 2, epochs: 8, batch_size: 32, lr: 1.0e-3,
+            reasoner_run: /tmp/langwm_smoke/runs/reasoner/oracle_gold}
+eval: {describer_probe_max: 64}
+train: {num_workers: 0, device: cpu, log_every: 20}

@@ -1,0 +1,31 @@
+# Python / tooling
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+wandb/
+.vscode/
+.idea/
+
+# Large data (re-create with scripts/fetch_alfred_frames.py and scripts/02_cache_latents.py)
+data/alfred/
+data/latents/
+# uncompressed copy (~110 MB, over GitHub's file limit); train.jsonl.gz is committed
+data/transitions/train.jsonl
+
+# Model checkpoints and hidden states (100-150 MB each)
+*.pt
+*.pth
+*.safetensors
+*.bin
+
+# Run outputs: keep results, logs and change notes; drop bulky or partial files
+runs/describer/descriptions_train.partial.jsonl
+runs/logs/run_all_attempt*.out
+
+# Archives
+*.7z
+*.zip
+*.aria2

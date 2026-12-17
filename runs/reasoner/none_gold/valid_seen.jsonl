@@ -1,0 +1,758 @@
+{"id": "look_at_obj_in_light-CD-None-DeskLamp-302/trial_T20190907_154618_526741#0", "delta_pred": "", "delta_gold": "You move to the shelf 3."}
+{"id": "look_at_obj_in_light-CD-None-DeskLamp-302/trial_T20190907_154618_526741#1", "delta_pred": "", "delta_gold": "You pick up the cd 1 from the shelf 3."}
+{"id": "look_at_obj_in_light-CD-None-DeskLamp-302/trial_T20190907_154618_526741#2", "delta_pred": "", "delta_gold": "You move from the shelf 3 to the sidetable 2."}
+{"id": "look_at_obj_in_light-CD-None-DeskLamp-302/trial_T20190907_154618_526741#3", "delta_pred": "", "delta_gold": "The desklamp 1 is now on."}
+{"id": "look_at_obj_in_light-CD-None-DeskLamp-314/trial_T20190907_114323_767231#0", "delta_pred": "", "delta_gold": "You move to the garbagecan 1."}
+{"id": "look_at_obj_in_light-CD-None-DeskLamp-314/trial_T20190907_114323_767231#1", "delta_pred": "", "delta_gold": "You pick up the cd 1 from the garbagecan 1."}
+{"id": "look_at_obj_in_light-CD-None-DeskLamp-314/trial_T20190907_114323_767231#2", "delta_pred": "", "delta_gold": "You move from the garbagecan 1 to the desk 1."}
+{"id": "look_at_obj_in_light-CD-None-DeskLamp-314/trial_T20190907_114323_767231#3", "delta_pred": "", "delta_gold": "The desklamp 1 is now on."}
+{"id": "look_at_obj_in_light-CD-None-DeskLamp-320/trial_T20190907_224451_655673#0", "delta_pred": "", "delta_gold": "You move to the desk 1."}
+{"id": "look_at_obj_in_light-CD-None-DeskLamp-320/trial_T20190907_224451_655673#1", "delta_pred": "", "delta_gold": "You pick up the cd 1 from the desk 1."}
+{"id": "look_at_obj_in_light-CD-None-DeskLamp-320/trial_T20190907_224451_655673#2", "delta_pred": "", "delta_gold": "You move from the desk 1 to the shelf 2."}
+{"id": "look_at_obj_in_light-CD-None-DeskLamp-320/trial_T20190907_224451_655673#3", "delta_pred": "", "delta_gold": "The desklamp 1 is now on."}
+{"id": "look_at_obj_in_light-KeyChain-None-DeskLamp-327/trial_T20190906_202601_548273#0", "delta_pred": "", "delta_gold": "You move to the dresser 1."}
+{"id": "look_at_obj_in_light-KeyChain-None-DeskLamp-327/trial_T20190906_202601_548273#1", "delta_pred": "", "delta_gold": "You pick up the keychain 3 from the dresser 1."}
+{"id": "look_at_obj_in_light-KeyChain-None-DeskLamp-327/trial_T20190906_202601_548273#2", "delta_pred": "", "delta_gold": "Nothing changes."}
+{"id": "look_at_obj_in_light-KeyChain-None-DeskLamp-327/trial_T20190906_202601_548273#3", "delta_pred": "", "delta_gold": "The desklamp 1 is now on."}
+{"id": "look_at_obj_in_light-AlarmClock-None-DeskLamp-323/trial_T20190909_044715_250790#0", "delta_pred": "", "delta_gold": "You move to the dresser 1."}
+{"id": "look_at_obj_in_light-AlarmClock-None-DeskLamp-323/trial_T20190909_044715_250790#1", "delta_pred": "", "delta_gold": "You pick up the alarmclock 1 from the dresser 1."}
+{"id": "look_at_obj_in_light-AlarmClock-None-DeskLamp-323/trial_T20190909_044715_250790#2", "delta_pred": "", "delta_gold": "You move from the dresser 1 to the desk 1."}
+{"id": "look_at_obj_in_light-AlarmClock-None-DeskLamp-323/trial_T20190909_044715_250790#3", "delta_pred": "", "delta_gold": "The desklamp 1 is now on."}
+{"id": "look_at_obj_in_light-Bowl-None-DeskLamp-301/trial_T20190909_150719_492274#0", "delta_pred": "", "delta_gold": "You move to the desk 1."}
+{"id": "look_at_obj_in_light-Bowl-None-DeskLamp-301/trial_T20190909_150719_492274#1", "delta_pred": "", "delta_gold": "You pick up the bowl 1 from the desk 1."}
+{"id": "look_at_obj_in_light-Bowl-None-DeskLamp-301/trial_T20190909_150719_492274#2", "delta_pred": "", "delta_gold": "You move from the desk 1 to the dresser 1."}
+{"id": "look_at_obj_in_light-Bowl-None-DeskLamp-301/trial_T20190909_150719_492274#3", "delta_pred": "", "delta_gold": "The desklamp 1 is now on."}
+{"id": "look_at_obj_in_light-Bowl-None-DeskLamp-316/trial_T20190908_230702_962704#0", "delta_pred": "", "delta_gold": "You move to the desk 1."}
+{"id": "look_at_obj_in_light-Bowl-None-DeskLamp-316/trial_T20190908_230702_962704#1", "delta_pred": "", "delta_gold": "You pick up the bowl 1 from the desk 1."}
+{"id": "look_at_obj_in_light-Bowl-None-DeskLamp-316/trial_T20190908_230702_962704#2", "delta_pred": "", "delta_gold": "Nothing changes."}
+{"id": "look_at_obj_in_light-Bowl-None-DeskLamp-316/trial_T20190908_230702_962704#3", "delta_pred": "", "delta_gold": "The desklamp 1 is now on."}
+{"id": "look_at_obj_in_light-Box-None-DeskLamp-205/trial_T20190907_074425_330493#0", "delta_pred": "", "delta_gold": "You move to the diningtable 1."}
+{"id": "look_at_obj_in_light-Box-None-DeskLamp-205/trial_T20190907_074425_330493#1", "delta_pred": "", "delta_gold": "You pick up the box 1 from the diningtable 1."}
+{"id": "look_at_obj_in_light-Box-None-DeskLamp-205/trial_T20190907_074425_330493#2", "delta_pred": "", "delta_gold": "You move from the diningtable 1 to the sidetable 3."}
+{"id": "look_at_obj_in_light-Box-None-DeskLamp-205/trial_T20190907_074425_330493#3", "delta_pred": "", "delta_gold": "The desklamp 1 is now on."}
+{"id": "look_at_obj_in_light-Laptop-None-DeskLamp-328/trial_T20190908_201550_622420#0", "delta_pred": "", "delta_gold": "You move to the desk 1."}
+{"id": "look_at_obj_in_light-Laptop-None-DeskLamp-328/trial_T20190908_201550_622420#1", "delta_pred": "", "delta_gold": "You pick up the laptop 1 from the desk 1."}
+{"id": "look_at_obj_in_light-Laptop-None-DeskLamp-328/trial_T20190908_201550_622420#2", "delta_pred": "", "delta_gold": "Nothing changes."}
+{"id": "look_at_obj_in_light-Laptop-None-DeskLamp-328/trial_T20190908_201550_622420#3", "delta_pred": "", "delta_gold": "The desklamp 1 is now on."}
+{"id": "look_at_obj_in_light-Pillow-None-DeskLamp-302/trial_T20190909_150916_682139#0", "delta_pred": "", "delta_gold": "You move to the bed 1."}
+{"id": "look_at_obj_in_light-Pillow-None-DeskLamp-302/trial_T20190909_150916_682139#1", "delta_pred": "", "delta_gold": "You pick up the pillow 1 from the bed 1."}
+{"id": "look_at_obj_in_light-Pillow-None-DeskLamp-302/trial_T20190909_150916_682139#2", "delta_pred": "", "delta_gold": "You move from the bed 1 to the sidetable 2."}
+{"id": "look_at_obj_in_light-Pillow-None-DeskLamp-302/trial_T20190909_150916_682139#3", "delta_pred": "", "delta_gold": "The desklamp 1 is now on."}
+{"id": "look_at_obj_in_light-Pillow-None-DeskLamp-323/trial_T20190908_053153_077977#0", "delta_pred": "", "delta_gold": "You move to the bed 2."}
+{"id": "look_at_obj_in_light-Pillow-None-DeskLamp-323/trial_T20190908_053153_077977#1", "delta_pred": "", "delta_gold": "You pick up the pillow 2 from the bed 2."}
+{"id": "look_at_obj_in_light-Pillow-None-DeskLamp-323/trial_T20190908_053153_077977#2", "delta_pred": "", "delta_gold": "You move from the bed 2 to the sidetable 2."}
+{"id": "look_at_obj_in_light-Pillow-None-DeskLamp-323/trial_T20190908_053153_077977#3", "delta_pred": "", "delta_gold": "The desklamp 2 is now on."}
+{"id": "look_at_obj_in_light-Statue-None-DeskLamp-216/trial_T20190909_193045_208933#0", "delta_pred": "", "delta_gold": "You move to the sidetable 2."}
+{"id": "look_at_obj_in_light-Statue-None-DeskLamp-216/trial_T20190909_193045_208933#1", "delta_pred": "", "delta_gold": "You pick up the statue 1 from the sidetable 2."}
+{"id": "look_at_obj_in_light-Statue-None-DeskLamp-216/trial_T20190909_193045_208933#2", "delta_pred": "", "delta_gold": "You move from the sidetable 2 to the sidetable 1."}
+{"id": "look_at_obj_in_light-Statue-None-DeskLamp-216/trial_T20190909_193045_208933#3", "delta_pred": "", "delta_gold": "The desklamp 1 is now on."}
+{"id": "look_at_obj_in_light-Vase-None-DeskLamp-303/trial_T20190907_150418_457594#0", "delta_pred": "", "delta_gold": "You move to the desk 1."}
+{"id": "look_at_obj_in_light-Vase-None-DeskLamp-303/trial_T20190907_150418_457594#1", "delta_pred": "", "delta_gold": "You pick up the vase 4 from the desk 1."}
+{"id": "look_at_obj_in_light-Vase-None-DeskLamp-303/trial_T20190907_150418_457594#2", "delta_pred": "", "delta_gold": "Nothing changes."}
+{"id": "look_at_obj_in_light-Vase-None-DeskLamp-303/trial_T20190907_150418_457594#3", "delta_pred": "", "delta_gold": "The desklamp 1 is now on."}
+{"id": "pick_and_place_simple-Book-None-SideTable-329/trial_T20190908_050633_745514#0", "delta_pred": "", "delta_gold": "You move to the bed 1."}
+{"id": "pick_and_place_simple-Book-None-SideTable-329/trial_T20190908_050633_745514#1", "delta_pred": "", "delta_gold": "You pick up the book 1 from the bed 1."}
+{"id": "pick_and_place_simple-Book-None-SideTable-329/trial_T20190908_050633_745514#2", "delta_pred": "", "delta_gold": "You move from the bed 1 to the sidetable 2."}
+{"id": "pick_and_place_simple-Book-None-SideTable-329/trial_T20190908_050633_745514#3", "delta_pred": "", "delta_gold": "You put the book 1 on the sidetable 2."}
+{"id": "pick_and_place_simple-Book-None-Sofa-229/trial_T20190907_042856_259139#0", "delta_pred": "", "delta_gold": "You move to the sidetable 3."}
+{"id": "pick_and_place_simple-Book-None-Sofa-229/trial_T20190907_042856_259139#1", "delta_pred": "", "delta_gold": "You pick up the book 1 from the sidetable 3."}
+{"id": "pick_and_place_simple-Book-None-Sofa-229/trial_T20190907_042856_259139#2", "delta_pred": "", "delta_gold": "You move from the sidetable 3 to the sofa 1."}
+{"id": "pick_and_place_simple-Book-None-Sofa-229/trial_T20190907_042856_259139#3", "delta_pred": "", "delta_gold": "You put the book 1 on the sofa 1."}
+{"id": "pick_and_place_simple-Bowl-None-CoffeeTable-201/trial_T20190907_171639_045329#0", "delta_pred": "", "delta_gold": "You move to the diningtable 2."}
+{"id": "pick_and_place_simple-Bowl-None-CoffeeTable-201/trial_T20190907_171639_045329#1", "delta_pred": "", "delta_gold": "You pick up the bowl 1 from the diningtable 2."}
+{"id": "pick_and_place_simple-Bowl-None-CoffeeTable-201/trial_T20190907_171639_045329#2", "delta_pred": "", "delta_gold": "You move from the diningtable 2 to the coffeetable 1."}
+{"id": "pick_and_place_simple-Bowl-None-CoffeeTable-201/trial_T20190907_171639_045329#3", "delta_pred": "", "delta_gold": "You put the bowl 1 on the coffeetable 1."}
+{"id": "pick_and_place_simple-Box-None-Dresser-224/trial_T20190907_164104_229696#0", "delta_pred": "", "delta_gold": "You move to the sofa 1."}
+{"id": "pick_and_place_simple-Box-None-Dresser-224/trial_T20190907_164104_229696#1", "delta_pred": "", "delta_gold": "You pick up the box 3 from the sofa 1."}
+{"id": "pick_and_place_simple-Box-None-Dresser-224/trial_T20190907_164104_229696#2", "delta_pred": "", "delta_gold": "You move from the sofa 1 to the dresser 1."}
+{"id": "pick_and_place_simple-Box-None-Dresser-224/trial_T20190907_164104_229696#3", "delta_pred": "", "delta_gold": "You put the box 3 on the dresser 1."}
+{"id": "pick_and_place_simple-Candle-None-Cart-401/trial_T20190909_081908_677973#0", "delta_pred": "", "delta_gold": "You move to the toilet 1."}
+{"id": "pick_and_place_simple-Candle-None-Cart-401/trial_T20190909_081908_677973#1", "delta_pred": "", "delta_gold": "You pick up the candle 1 from the toilet 1."}
+{"id": "pick_and_place_simple-Candle-None-Cart-401/trial_T20190909_081908_677973#2", "delta_pred": "", "delta_gold": "You move from the toilet 1 to the cart 1."}
+{"id": "pick_and_place_simple-Candle-None-Cart-401/trial_T20190909_081908_677973#3", "delta_pred": "", "delta_gold": "You put the candle 1 on the cart 1."}
+{"id": "pick_and_place_simple-Candle-None-Toilet-407/trial_T20190909_055248_059513#0", "delta_pred": "", "delta_gold": "You move to the countertop 1."}
+{"id": "pick_and_place_simple-Candle-None-Toilet-407/trial_T20190909_055248_059513#1", "delta_pred": "", "delta_gold": "You pick up the candle 3 from the countertop 1."}
+{"id": "pick_and_place_simple-Candle-None-Toilet-407/trial_T20190909_055248_059513#2", "delta_pred": "", "delta_gold": "You move from the countertop 1 to the toilet 1."}
+{"id": "pick_and_place_simple-Candle-None-Toilet-407/trial_T20190909_055248_059513#3", "delta_pred": "", "delta_gold": "You put the candle 3 on the toilet 1."}
+{"id": "pick_and_place_simple-Candle-None-Toilet-429/trial_T20190908_052232_887934#0", "delta_pred": "", "delta_gold": "You move to the shelf 3."}
+{"id": "pick_and_place_simple-Candle-None-Toilet-429/trial_T20190908_052232_887934#1", "delta_pred": "", "delta_gold": "You pick up the candle 2 from the shelf 3."}
+{"id": "pick_and_place_simple-Candle-None-Toilet-429/trial_T20190908_052232_887934#2", "delta_pred": "", "delta_gold": "You move from the shelf 3 to the toilet 1."}
+{"id": "pick_and_place_simple-Candle-None-Toilet-429/trial_T20190908_052232_887934#3", "delta_pred": "", "delta_gold": "You put the candle 2 on the toilet 1."}
+{"id": "pick_and_place_simple-CellPhone-None-ArmChair-318/trial_T20190909_120047_968274#0", "delta_pred": "", "delta_gold": "You move to the dresser 2."}
+{"id": "pick_and_place_simple-CellPhone-None-ArmChair-318/trial_T20190909_120047_968274#1", "delta_pred": "", "delta_gold": "You pick up the cellphone 3 from the dresser 2."}
+{"id": "pick_and_place_simple-CellPhone-None-ArmChair-318/trial_T20190909_120047_968274#2", "delta_pred": "", "delta_gold": "You move from the dresser 2 to the armchair 1."}
+{"id": "pick_and_place_simple-CellPhone-None-ArmChair-318/trial_T20190909_120047_968274#3", "delta_pred": "", "delta_gold": "You put the cellphone 3 on the armchair 1."}
+{"id": "pick_and_place_simple-CellPhone-None-Bed-324/trial_T20190907_233817_198528#0", "delta_pred": "", "delta_gold": "You move to the dresser 1."}
+{"id": "pick_and_place_simple-CellPhone-None-Bed-324/trial_T20190907_233817_198528#1", "delta_pred": "", "delta_gold": "You pick up the cellphone 1 from the dresser 1."}
+{"id": "pick_and_place_simple-CellPhone-None-Bed-324/trial_T20190907_233817_198528#2", "delta_pred": "", "delta_gold": "You move from the dresser 1 to the bed 1."}
+{"id": "pick_and_place_simple-CellPhone-None-Bed-324/trial_T20190907_233817_198528#3", "delta_pred": "", "delta_gold": "You put the cellphone 1 on the bed 1."}
+{"id": "pick_and_place_simple-CreditCard-None-ArmChair-201/trial_T20190908_124340_258012#0", "delta_pred": "", "delta_gold": "You move to the sofa 1."}
+{"id": "pick_and_place_simple-CreditCard-None-ArmChair-201/trial_T20190908_124340_258012#1", "delta_pred": "", "delta_gold": "You pick up the creditcard 3 from the sofa 1."}
+{"id": "pick_and_place_simple-CreditCard-None-ArmChair-201/trial_T20190908_124340_258012#2", "delta_pred": "", "delta_gold": "You move from the sofa 1 to the armchair 2."}
+{"id": "pick_and_place_simple-CreditCard-None-ArmChair-201/trial_T20190908_124340_258012#3", "delta_pred": "", "delta_gold": "You put the creditcard 3 on the armchair 2."}
+{"id": "pick_and_place_simple-CreditCard-None-Drawer-227/trial_T20190909_010644_297017#0", "delta_pred": "", "delta_gold": "You move to the diningtable 1."}
+{"id": "pick_and_place_simple-CreditCard-None-Drawer-227/trial_T20190909_010644_297017#1", "delta_pred": "", "delta_gold": "You pick up the creditcard 1 from the diningtable 1."}
+{"id": "pick_and_place_simple-CreditCard-None-Drawer-227/trial_T20190909_010644_297017#2", "delta_pred": "", "delta_gold": "You move from the diningtable 1 to the drawer 1."}
+{"id": "pick_and_place_simple-CreditCard-None-Drawer-227/trial_T20190909_010644_297017#3", "delta_pred": "", "delta_gold": "You put the creditcard 1 in the drawer 1. The drawer 1 is now open."}
+{"id": "pick_and_place_simple-Egg-None-Microwave-4/trial_T20190906_234406_356490#0", "delta_pred": "", "delta_gold": "You move to the sinkbasin 1."}
+{"id": "pick_and_place_simple-Egg-None-Microwave-4/trial_T20190906_234406_356490#1", "delta_pred": "", "delta_gold": "You pick up the egg 2 from the sinkbasin 1."}
+{"id": "pick_and_place_simple-Egg-None-Microwave-4/trial_T20190906_234406_356490#2", "delta_pred": "", "delta_gold": "You move from the sinkbasin 1 to the microwave 1."}
+{"id": "pick_and_place_simple-Egg-None-Microwave-4/trial_T20190906_234406_356490#3", "delta_pred": "", "delta_gold": "You put the egg 2 in the microwave 1. The microwave 1 is now open."}
+{"id": "pick_and_place_simple-Mug-None-Dresser-311/trial_T20190909_152837_739016#0", "delta_pred": "", "delta_gold": "You move to the diningtable 1."}
+{"id": "pick_and_place_simple-Mug-None-Dresser-311/trial_T20190909_152837_739016#1", "delta_pred": "", "delta_gold": "You pick up the mug 1 from the diningtable 1."}
+{"id": "pick_and_place_simple-Mug-None-Dresser-311/trial_T20190909_152837_739016#2", "delta_pred": "", "delta_gold": "You move from the diningtable 1 to the dresser 1."}
+{"id": "pick_and_place_simple-Mug-None-Dresser-311/trial_T20190909_152837_739016#3", "delta_pred": "", "delta_gold": "You put the mug 1 on the dresser 1."}
+{"id": "pick_and_place_simple-Mug-None-SideTable-329/trial_T20190909_032318_169393#0", "delta_pred": "", "delta_gold": "You move to the diningtable 1."}
+{"id": "pick_and_place_simple-Mug-None-SideTable-329/trial_T20190909_032318_169393#1", "delta_pred": "", "delta_gold": "You pick up the mug 1 from the diningtable 1."}
+{"id": "pick_and_place_simple-Mug-None-SideTable-329/trial_T20190909_032318_169393#2", "delta_pred": "", "delta_gold": "You move from the diningtable 1 to the sidetable 2."}
+{"id": "pick_and_place_simple-Mug-None-SideTable-329/trial_T20190909_032318_169393#3", "delta_pred": "", "delta_gold": "You put the mug 1 on the sidetable 2."}
+{"id": "pick_and_place_simple-Mug-None-SideTable-329/trial_T20190909_032340_274147#0", "delta_pred": "", "delta_gold": "You move to the diningtable 1."}
+{"id": "pick_and_place_simple-Mug-None-SideTable-329/trial_T20190909_032340_274147#1", "delta_pred": "", "delta_gold": "You pick up the mug 2 from the diningtable 1."}
+{"id": "pick_and_place_simple-Mug-None-SideTable-329/trial_T20190909_032340_274147#2", "delta_pred": "", "delta_gold": "You move from the diningtable 1 to the sidetable 2."}
+{"id": "pick_and_place_simple-Mug-None-SideTable-329/trial_T20190909_032340_274147#3", "delta_pred": "", "delta_gold": "You put the mug 2 on the sidetable 2."}
+{"id": "pick_and_place_simple-Newspaper-None-Sofa-224/trial_T20190909_111324_949106#0", "delta_pred": "", "delta_gold": "You move to the sidetable 3."}
+{"id": "pick_and_place_simple-Newspaper-None-Sofa-224/trial_T20190909_111324_949106#1", "delta_pred": "", "delta_gold": "You pick up the newspaper 1 from the sidetable 3."}
+{"id": "pick_and_place_simple-Newspaper-None-Sofa-224/trial_T20190909_111324_949106#2", "delta_pred": "", "delta_gold": "You move from the sidetable 3 to the sofa 1."}
+{"id": "pick_and_place_simple-Newspaper-None-Sofa-224/trial_T20190909_111324_949106#3", "delta_pred": "", "delta_gold": "You put the newspaper 1 on the sofa 1."}
+{"id": "pick_and_place_simple-Pencil-None-Desk-310/trial_T20190909_113054_894334#0", "delta_pred": "", "delta_gold": "You move to the garbagecan 1."}
+{"id": "pick_and_place_simple-Pencil-None-Desk-310/trial_T20190909_113054_894334#1", "delta_pred": "", "delta_gold": "You pick up the pencil 2 from the garbagecan 1."}
+{"id": "pick_and_place_simple-Pencil-None-Desk-310/trial_T20190909_113054_894334#2", "delta_pred": "", "delta_gold": "You move from the garbagecan 1 to the desk 1."}
+{"id": "pick_and_place_simple-Pencil-None-Desk-310/trial_T20190909_113054_894334#3", "delta_pred": "", "delta_gold": "You put the pencil 2 on the desk 1."}
+{"id": "pick_and_place_simple-Pencil-None-Dresser-330/trial_T20190909_071128_012892#0", "delta_pred": "", "delta_gold": "You move to the sidetable 1."}
+{"id": "pick_and_place_simple-Pencil-None-Dresser-330/trial_T20190909_071128_012892#1", "delta_pred": "", "delta_gold": "You pick up the pencil 1 from the sidetable 1."}
+{"id": "pick_and_place_simple-Pencil-None-Dresser-330/trial_T20190909_071128_012892#2", "delta_pred": "", "delta_gold": "You move from the sidetable 1 to the dresser 2."}
+{"id": "pick_and_place_simple-Pencil-None-Dresser-330/trial_T20190909_071128_012892#3", "delta_pred": "", "delta_gold": "You put the pencil 1 on the dresser 2."}
+{"id": "pick_and_place_simple-RemoteControl-None-ArmChair-230/trial_T20190909_021000_274398#0", "delta_pred": "", "delta_gold": "You move to the coffeetable 1."}
+{"id": "pick_and_place_simple-RemoteControl-None-ArmChair-230/trial_T20190909_021000_274398#1", "delta_pred": "", "delta_gold": "You pick up the remotecontrol 2 from the coffeetable 1."}
+{"id": "pick_and_place_simple-RemoteControl-None-ArmChair-230/trial_T20190909_021000_274398#2", "delta_pred": "", "delta_gold": "You move from the coffeetable 1 to the armchair 2."}
+{"id": "pick_and_place_simple-RemoteControl-None-ArmChair-230/trial_T20190909_021000_274398#3", "delta_pred": "", "delta_gold": "You put the remotecontrol 2 on the armchair 2."}
+{"id": "pick_and_place_simple-RemoteControl-None-Sofa-207/trial_T20190909_153609_373481#0", "delta_pred": "", "delta_gold": "You move to the coffeetable 2."}
+{"id": "pick_and_place_simple-RemoteControl-None-Sofa-207/trial_T20190909_153609_373481#1", "delta_pred": "", "delta_gold": "You pick up the remotecontrol 2 from the coffeetable 2."}
+{"id": "pick_and_place_simple-RemoteControl-None-Sofa-207/trial_T20190909_153609_373481#2", "delta_pred": "", "delta_gold": "You move from the coffeetable 2 to the sofa 1."}
+{"id": "pick_and_place_simple-RemoteControl-None-Sofa-207/trial_T20190909_153609_373481#3", "delta_pred": "", "delta_gold": "You put the remotecontrol 2 on the sofa 1."}
+{"id": "pick_and_place_simple-SoapBar-None-Cart-401/trial_T20190907_054906_608944#0", "delta_pred": "", "delta_gold": "You move to the shelf 2."}
+{"id": "pick_and_place_simple-SoapBar-None-Cart-401/trial_T20190907_054906_608944#1", "delta_pred": "", "delta_gold": "You pick up the soapbar 1 from the shelf 2."}
+{"id": "pick_and_place_simple-SoapBar-None-Cart-401/trial_T20190907_054906_608944#2", "delta_pred": "", "delta_gold": "You move from the shelf 2 to the cart 1."}
+{"id": "pick_and_place_simple-SoapBar-None-Cart-401/trial_T20190907_054906_608944#3", "delta_pred": "", "delta_gold": "You put the soapbar 1 on the cart 1."}
+{"id": "pick_and_place_simple-SoapBottle-None-Cabinet-414/trial_T20190908_110131_524518#0", "delta_pred": "", "delta_gold": "You move to the countertop 1."}
+{"id": "pick_and_place_simple-SoapBottle-None-Cabinet-414/trial_T20190908_110131_524518#1", "delta_pred": "", "delta_gold": "You pick up the soapbottle 1 from the countertop 1."}
+{"id": "pick_and_place_simple-SoapBottle-None-Cabinet-414/trial_T20190908_110131_524518#2", "delta_pred": "", "delta_gold": "You move from the countertop 1 to the cabinet 8."}
+{"id": "pick_and_place_simple-SoapBottle-None-Cabinet-414/trial_T20190908_110131_524518#3", "delta_pred": "", "delta_gold": "You put the soapbottle 1 in the cabinet 8. The cabinet 8 is now open."}
+{"id": "pick_and_place_simple-SprayBottle-None-Toilet-418/trial_T20190906_190942_706186#0", "delta_pred": "", "delta_gold": "You move to the countertop 1."}
+{"id": "pick_and_place_simple-SprayBottle-None-Toilet-418/trial_T20190906_190942_706186#1", "delta_pred": "", "delta_gold": "You pick up the spraybottle 2 from the countertop 1."}
+{"id": "pick_and_place_simple-SprayBottle-None-Toilet-418/trial_T20190906_190942_706186#2", "delta_pred": "", "delta_gold": "You move from the countertop 1 to the toilet 1."}
+{"id": "pick_and_place_simple-SprayBottle-None-Toilet-418/trial_T20190906_190942_706186#3", "delta_pred": "", "delta_gold": "You put the spraybottle 2 on the toilet 1."}
+{"id": "pick_and_place_simple-TissueBox-None-Toilet-426/trial_T20190910_155319_795672#0", "delta_pred": "", "delta_gold": "You move to the countertop 1."}
+{"id": "pick_and_place_simple-TissueBox-None-Toilet-426/trial_T20190910_155319_795672#1", "delta_pred": "", "delta_gold": "You pick up the tissuebox 3 from the countertop 1."}
+{"id": "pick_and_place_simple-TissueBox-None-Toilet-426/trial_T20190910_155319_795672#2", "delta_pred": "", "delta_gold": "You move from the countertop 1 to the toilet 1."}
+{"id": "pick_and_place_simple-TissueBox-None-Toilet-426/trial_T20190910_155319_795672#3", "delta_pred": "", "delta_gold": "You put the tissuebox 3 on the toilet 1."}
+{"id": "pick_and_place_simple-ToiletPaper-None-ToiletPaperHanger-415/trial_T20190908_050518_595510#0", "delta_pred": "", "delta_gold": "You move to the toilet 1."}
+{"id": "pick_and_place_simple-ToiletPaper-None-ToiletPaperHanger-415/trial_T20190908_050518_595510#1", "delta_pred": "", "delta_gold": "You pick up the toiletpaper 2 from the toilet 1."}
+{"id": "pick_and_place_simple-ToiletPaper-None-ToiletPaperHanger-415/trial_T20190908_050518_595510#2", "delta_pred": "", "delta_gold": "You move from the toilet 1 to the toiletpaperhanger 1."}
+{"id": "pick_and_place_simple-ToiletPaper-None-ToiletPaperHanger-415/trial_T20190908_050518_595510#3", "delta_pred": "", "delta_gold": "You put the toiletpaper 2 on the toiletpaperhanger 1."}
+{"id": "pick_and_place_simple-SoapBottle-None-CounterTop-417/trial_T20190910_112922_368384#0", "delta_pred": "", "delta_gold": "You move to the cabinet 4."}
+{"id": "pick_and_place_simple-SoapBottle-None-CounterTop-417/trial_T20190910_112922_368384#1", "delta_pred": "", "delta_gold": "You pick up the soapbottle 1 from the cabinet 4. The cabinet 4 is now open."}
+{"id": "pick_and_place_simple-SoapBottle-None-CounterTop-417/trial_T20190910_112922_368384#2", "delta_pred": "", "delta_gold": "You move from the cabinet 4 to the countertop 1."}
+{"id": "pick_and_place_simple-SoapBottle-None-CounterTop-417/trial_T20190910_112922_368384#3", "delta_pred": "", "delta_gold": "You put the soapbottle 1 on the countertop 1."}
+{"id": "pick_and_place_simple-SprayBottle-None-Cabinet-413/trial_T20190907_114931_692464#0", "delta_pred": "", "delta_gold": "You move to the toilet 1."}
+{"id": "pick_and_place_simple-SprayBottle-None-Cabinet-413/trial_T20190907_114931_692464#1", "delta_pred": "", "delta_gold": "You pick up the spraybottle 3 from the toilet 1."}
+{"id": "pick_and_place_simple-SprayBottle-None-Cabinet-413/trial_T20190907_114931_692464#2", "delta_pred": "", "delta_gold": "You move from the toilet 1 to the cabinet 2."}
+{"id": "pick_and_place_simple-SprayBottle-None-Cabinet-413/trial_T20190907_114931_692464#3", "delta_pred": "", "delta_gold": "You put the spraybottle 3 in the cabinet 2. The cabinet 2 is now open."}
+{"id": "pick_and_place_simple-SprayBottle-None-GarbageCan-409/trial_T20190908_054742_818364#0", "delta_pred": "", "delta_gold": "You move to the countertop 1."}
+{"id": "pick_and_place_simple-SprayBottle-None-GarbageCan-409/trial_T20190908_054742_818364#1", "delta_pred": "", "delta_gold": "You pick up the spraybottle 2 from the countertop 1."}
+{"id": "pick_and_place_simple-SprayBottle-None-GarbageCan-409/trial_T20190908_054742_818364#2", "delta_pred": "", "delta_gold": "You move from the countertop 1 to the garbagecan 1."}
+{"id": "pick_and_place_simple-SprayBottle-None-GarbageCan-409/trial_T20190908_054742_818364#3", "delta_pred": "", "delta_gold": "You put the spraybottle 2 in the garbagecan 1."}
+{"id": "pick_and_place_simple-SprayBottle-None-Toilet-415/trial_T20190909_075955_678702#0", "delta_pred": "", "delta_gold": "You move to the countertop 1."}
+{"id": "pick_and_place_simple-SprayBottle-None-Toilet-415/trial_T20190909_075955_678702#1", "delta_pred": "", "delta_gold": "You pick up the spraybottle 1 from the countertop 1."}
+{"id": "pick_and_place_simple-SprayBottle-None-Toilet-415/trial_T20190909_075955_678702#2", "delta_pred": "", "delta_gold": "You move from the countertop 1 to the toilet 1."}
+{"id": "pick_and_place_simple-SprayBottle-None-Toilet-415/trial_T20190909_075955_678702#3", "delta_pred": "", "delta_gold": "You put the spraybottle 1 on the toilet 1."}
+{"id": "pick_and_place_simple-Tomato-None-Microwave-13/trial_T20190908_124829_632660#0", "delta_pred": "", "delta_gold": "You move to the sinkbasin 1."}
+{"id": "pick_and_place_simple-Tomato-None-Microwave-13/trial_T20190908_124829_632660#1", "delta_pred": "", "delta_gold": "You pick up the tomato 1 from the sinkbasin 1."}
+{"id": "pick_and_place_simple-Tomato-None-Microwave-13/trial_T20190908_124829_632660#2", "delta_pred": "", "delta_gold": "You move from the sinkbasin 1 to the microwave 1."}
+{"id": "pick_and_place_simple-Tomato-None-Microwave-13/trial_T20190908_124829_632660#3", "delta_pred": "", "delta_gold": "You put the tomato 1 in the microwave 1. The microwave 1 is now open."}
+{"id": "pick_and_place_simple-Vase-None-CoffeeTable-207/trial_T20190909_091246_807206#0", "delta_pred": "", "delta_gold": "You move to the tvstand 1."}
+{"id": "pick_and_place_simple-Vase-None-CoffeeTable-207/trial_T20190909_091246_807206#1", "delta_pred": "", "delta_gold": "You pick up the vase 1 from the tvstand 1."}
+{"id": "pick_and_place_simple-Vase-None-CoffeeTable-207/trial_T20190909_091246_807206#2", "delta_pred": "", "delta_gold": "You move from the tvstand 1 to the coffeetable 2."}
+{"id": "pick_and_place_simple-Vase-None-CoffeeTable-207/trial_T20190909_091246_807206#3", "delta_pred": "", "delta_gold": "You put the vase 1 on the coffeetable 2."}
+{"id": "pick_and_place_simple-Watch-None-SideTable-222/trial_T20190909_051813_197569#0", "delta_pred": "", "delta_gold": "You move to the coffeetable 1."}
+{"id": "pick_and_place_simple-Watch-None-SideTable-222/trial_T20190909_051813_197569#1", "delta_pred": "", "delta_gold": "You pick up the watch 2 from the coffeetable 1."}
+{"id": "pick_and_place_simple-Watch-None-SideTable-222/trial_T20190909_051813_197569#2", "delta_pred": "", "delta_gold": "You move from the coffeetable 1 to the sidetable 3."}
+{"id": "pick_and_place_simple-Watch-None-SideTable-222/trial_T20190909_051813_197569#3", "delta_pred": "", "delta_gold": "You put the watch 2 on the sidetable 3."}
+{"id": "pick_and_place_simple-WineBottle-None-Shelf-7/trial_T20190907_200154_378982#0", "delta_pred": "", "delta_gold": "You move to the diningtable 1."}
+{"id": "pick_and_place_simple-WineBottle-None-Shelf-7/trial_T20190907_200154_378982#1", "delta_pred": "", "delta_gold": "You pick up the winebottle 1 from the diningtable 1."}
+{"id": "pick_and_place_simple-WineBottle-None-Shelf-7/trial_T20190907_200154_378982#2", "delta_pred": "", "delta_gold": "You move from the diningtable 1 to the shelf 2."}
+{"id": "pick_and_place_simple-WineBottle-None-Shelf-7/trial_T20190907_200154_378982#3", "delta_pred": "", "delta_gold": "You put the winebottle 1 on the shelf 2."}
+{"id": "pick_clean_then_place_in_recep-Cloth-None-Cabinet-405/trial_T20190907_080903_889497#0", "delta_pred": "", "delta_gold": "You move to the cabinet 4."}
+{"id": "pick_clean_then_place_in_recep-Cloth-None-Cabinet-405/trial_T20190907_080903_889497#1", "delta_pred": "", "delta_gold": "You pick up the cloth 1 from the cabinet 4. The cabinet 4 is now open."}
+{"id": "pick_clean_then_place_in_recep-Cloth-None-Cabinet-405/trial_T20190907_080903_889497#2", "delta_pred": "", "delta_gold": "You move from the cabinet 4 to the sinkbasin 1."}
+{"id": "pick_clean_then_place_in_recep-Cloth-None-Cabinet-405/trial_T20190907_080903_889497#3", "delta_pred": "", "delta_gold": "The cloth 1 is now clean."}
+{"id": "pick_clean_then_place_in_recep-Cloth-None-Cabinet-405/trial_T20190907_080903_889497#4", "delta_pred": "", "delta_gold": "You move from the sinkbasin 1 to the cabinet 4."}
+{"id": "pick_clean_then_place_in_recep-Cloth-None-Cabinet-405/trial_T20190907_080903_889497#5", "delta_pred": "", "delta_gold": "You put the cloth 1 in the cabinet 4."}
+{"id": "pick_clean_then_place_in_recep-Cloth-None-Drawer-423/trial_T20190908_140701_251653#0", "delta_pred": "", "delta_gold": "You move to the countertop 2."}
+{"id": "pick_clean_then_place_in_recep-Cloth-None-Drawer-423/trial_T20190908_140701_251653#1", "delta_pred": "", "delta_gold": "You pick up the cloth 4 from the countertop 2."}
+{"id": "pick_clean_then_place_in_recep-Cloth-None-Drawer-423/trial_T20190908_140701_251653#2", "delta_pred": "", "delta_gold": "You move from the countertop 2 to the sinkbasin 2."}
+{"id": "pick_clean_then_place_in_recep-Cloth-None-Drawer-423/trial_T20190908_140701_251653#3", "delta_pred": "", "delta_gold": "The cloth 4 is now clean."}
+{"id": "pick_clean_then_place_in_recep-Cloth-None-Drawer-423/trial_T20190908_140701_251653#4", "delta_pred": "", "delta_gold": "You move from the sinkbasin 2 to the drawer 6."}
+{"id": "pick_clean_then_place_in_recep-Cloth-None-Drawer-423/trial_T20190908_140701_251653#5", "delta_pred": "", "delta_gold": "You put the cloth 4 in the drawer 6. The drawer 6 is now open."}
+{"id": "pick_clean_then_place_in_recep-DishSponge-None-Cart-401/trial_T20190907_024634_972453#0", "delta_pred": "", "delta_gold": "You move to the bathtubbasin 1."}
+{"id": "pick_clean_then_place_in_recep-DishSponge-None-Cart-401/trial_T20190907_024634_972453#1", "delta_pred": "", "delta_gold": "You pick up the dishsponge 3 from the bathtubbasin 1."}
+{"id": "pick_clean_then_place_in_recep-DishSponge-None-Cart-401/trial_T20190907_024634_972453#2", "delta_pred": "", "delta_gold": "You move from the bathtubbasin 1 to the sinkbasin 1."}
+{"id": "pick_clean_then_place_in_recep-DishSponge-None-Cart-401/trial_T20190907_024634_972453#3", "delta_pred": "", "delta_gold": "The dishsponge 3 is now clean."}
+{"id": "pick_clean_then_place_in_recep-DishSponge-None-Cart-401/trial_T20190907_024634_972453#4", "delta_pred": "", "delta_gold": "You move from the sinkbasin 1 to the cart 1."}
+{"id": "pick_clean_then_place_in_recep-DishSponge-None-Cart-401/trial_T20190907_024634_972453#5", "delta_pred": "", "delta_gold": "You put the dishsponge 3 on the cart 1."}
+{"id": "pick_clean_then_place_in_recep-ButterKnife-None-CounterTop-8/trial_T20190909_105559_983897#0", "delta_pred": "", "delta_gold": "You move to the countertop 2."}
+{"id": "pick_clean_then_place_in_recep-ButterKnife-None-CounterTop-8/trial_T20190909_105559_983897#1", "delta_pred": "", "delta_gold": "You pick up the butterknife 1 from the countertop 2."}
+{"id": "pick_clean_then_place_in_recep-ButterKnife-None-CounterTop-8/trial_T20190909_105559_983897#2", "delta_pred": "", "delta_gold": "You move from the countertop 2 to the sinkbasin 1."}
+{"id": "pick_clean_then_place_in_recep-ButterKnife-None-CounterTop-8/trial_T20190909_105559_983897#3", "delta_pred": "", "delta_gold": "The butterknife 1 is now clean."}
+{"id": "pick_clean_then_place_in_recep-ButterKnife-None-CounterTop-8/trial_T20190909_105559_983897#4", "delta_pred": "", "delta_gold": "You move from the sinkbasin 1 to the countertop 2."}
+{"id": "pick_clean_then_place_in_recep-ButterKnife-None-CounterTop-8/trial_T20190909_105559_983897#5", "delta_pred": "", "delta_gold": "You put the butterknife 1 on the countertop 2."}
+{"id": "pick_clean_then_place_in_recep-ButterKnife-None-DiningTable-16/trial_T20190909_114508_617301#0", "delta_pred": "", "delta_gold": "You move to the countertop 2."}
+{"id": "pick_clean_then_place_in_recep-ButterKnife-None-DiningTable-16/trial_T20190909_114508_617301#1", "delta_pred": "", "delta_gold": "You pick up the butterknife 3 from the countertop 2."}
+{"id": "pick_clean_then_place_in_recep-ButterKnife-None-DiningTable-16/trial_T20190909_114508_617301#2", "delta_pred": "", "delta_gold": "You move from the countertop 2 to the sinkbasin 1."}
+{"id": "pick_clean_then_place_in_recep-ButterKnife-None-DiningTable-16/trial_T20190909_114508_617301#3", "delta_pred": "", "delta_gold": "The butterknife 3 is now clean."}
+{"id": "pick_clean_then_place_in_recep-ButterKnife-None-DiningTable-16/trial_T20190909_114508_617301#4", "delta_pred": "", "delta_gold": "You move from the sinkbasin 1 to the diningtable 1."}
+{"id": "pick_clean_then_place_in_recep-ButterKnife-None-DiningTable-16/trial_T20190909_114508_617301#5", "delta_pred": "", "delta_gold": "You put the butterknife 3 on the diningtable 1."}
+{"id": "pick_clean_then_place_in_recep-ButterKnife-None-Drawer-2/trial_T20190908_121728_511866#0", "delta_pred": "", "delta_gold": "You move to the countertop 1."}
+{"id": "pick_clean_then_place_in_recep-ButterKnife-None-Drawer-2/trial_T20190908_121728_511866#1", "delta_pred": "", "delta_gold": "You pick up the butterknife 2 from the countertop 1."}
+{"id": "pick_clean_then_place_in_recep-ButterKnife-None-Drawer-2/trial_T20190908_121728_511866#2", "delta_pred": "", "delta_gold": "You move from the countertop 1 to the sinkbasin 1."}
+{"id": "pick_clean_then_place_in_recep-ButterKnife-None-Drawer-2/trial_T20190908_121728_511866#3", "delta_pred": "", "delta_gold": "The butterknife 2 is now clean."}
+{"id": "pick_clean_then_place_in_recep-ButterKnife-None-Drawer-2/trial_T20190908_121728_511866#4", "delta_pred": "", "delta_gold": "You move from the sinkbasin 1 to the drawer 7."}
+{"id": "pick_clean_then_place_in_recep-ButterKnife-None-Drawer-2/trial_T20190908_121728_511866#5", "delta_pred": "", "delta_gold": "You put the butterknife 2 in the drawer 7."}
+{"id": "pick_clean_then_place_in_recep-ButterKnife-None-Drawer-30/trial_T20190908_052007_212776#0", "delta_pred": "", "delta_gold": "You move to the countertop 4."}
+{"id": "pick_clean_then_place_in_recep-ButterKnife-None-Drawer-30/trial_T20190908_052007_212776#1", "delta_pred": "", "delta_gold": "You pick up the butterknife 2 from the countertop 4."}
+{"id": "pick_clean_then_place_in_recep-ButterKnife-None-Drawer-30/trial_T20190908_052007_212776#2", "delta_pred": "", "delta_gold": "You move from the countertop 4 to the sinkbasin 1."}
+{"id": "pick_clean_then_place_in_recep-ButterKnife-None-Drawer-30/trial_T20190908_052007_212776#3", "delta_pred": "", "delta_gold": "The butterknife 2 is now clean."}
+{"id": "pick_clean_then_place_in_recep-ButterKnife-None-Drawer-30/trial_T20190908_052007_212776#4", "delta_pred": "", "delta_gold": "You move from the sinkbasin 1 to the drawer 2."}
+{"id": "pick_clean_then_place_in_recep-ButterKnife-None-Drawer-30/trial_T20190908_052007_212776#5", "delta_pred": "", "delta_gold": "You put the butterknife 2 in the drawer 2. The drawer 2 is now open."}
+{"id": "pick_clean_then_place_in_recep-DishSponge-None-CounterTop-403/trial_T20190908_144357_621068#0", "delta_pred": "", "delta_gold": "You move to the bathtubbasin 1."}
+{"id": "pick_clean_then_place_in_recep-DishSponge-None-CounterTop-403/trial_T20190908_144357_621068#1", "delta_pred": "", "delta_gold": "You pick up the dishsponge 2 from the bathtubbasin 1."}
+{"id": "pick_clean_then_place_in_recep-DishSponge-None-CounterTop-403/trial_T20190908_144357_621068#2", "delta_pred": "", "delta_gold": "You move from the bathtubbasin 1 to the sinkbasin 2."}
+{"id": "pick_clean_then_place_in_recep-DishSponge-None-CounterTop-403/trial_T20190908_144357_621068#3", "delta_pred": "", "delta_gold": "The dishsponge 2 is now clean."}
+{"id": "pick_clean_then_place_in_recep-DishSponge-None-CounterTop-403/trial_T20190908_144357_621068#4", "delta_pred": "", "delta_gold": "You move from the sinkbasin 2 to the countertop 1."}
+{"id": "pick_clean_then_place_in_recep-DishSponge-None-CounterTop-403/trial_T20190908_144357_621068#5", "delta_pred": "", "delta_gold": "You put the dishsponge 2 on the countertop 1."}
+{"id": "pick_clean_then_place_in_recep-Fork-None-CounterTop-23/trial_T20190908_233922_171295#0", "delta_pred": "", "delta_gold": "You move to the diningtable 1."}
+{"id": "pick_clean_then_place_in_recep-Fork-None-CounterTop-23/trial_T20190908_233922_171295#1", "delta_pred": "", "delta_gold": "You pick up the fork 2 from the diningtable 1."}
+{"id": "pick_clean_then_place_in_recep-Fork-None-CounterTop-23/trial_T20190908_233922_171295#2", "delta_pred": "", "delta_gold": "You move from the diningtable 1 to the sinkbasin 1."}
+{"id": "pick_clean_then_place_in_recep-Fork-None-CounterTop-23/trial_T20190908_233922_171295#3", "delta_pred": "", "delta_gold": "The fork 2 is now clean."}
+{"id": "pick_clean_then_place_in_recep-Fork-None-CounterTop-23/trial_T20190908_233922_171295#4", "delta_pred": "", "delta_gold": "You move from the sinkbasin 1 to the countertop 1."}
+{"id": "pick_clean_then_place_in_recep-Fork-None-CounterTop-23/trial_T20190908_233922_171295#5", "delta_pred": "", "delta_gold": "You put the fork 2 on the countertop 1."}
+{"id": "pick_clean_then_place_in_recep-Fork-None-Drawer-8/trial_T20190908_132152_999725#0", "delta_pred": "", "delta_gold": "You move to the countertop 3."}
+{"id": "pick_clean_then_place_in_recep-Fork-None-Drawer-8/trial_T20190908_132152_999725#1", "delta_pred": "", "delta_gold": "You pick up the fork 1 from the countertop 3."}
+{"id": "pick_clean_then_place_in_recep-Fork-None-Drawer-8/trial_T20190908_132152_999725#2", "delta_pred": "", "delta_gold": "You move from the countertop 3 to the sinkbasin 1."}
+{"id": "pick_clean_then_place_in_recep-Fork-None-Drawer-8/trial_T20190908_132152_999725#3", "delta_pred": "", "delta_gold": "The fork 1 is now clean."}
+{"id": "pick_clean_then_place_in_recep-Fork-None-Drawer-8/trial_T20190908_132152_999725#4", "delta_pred": "", "delta_gold": "You move from the sinkbasin 1 to the drawer 4."}
+{"id": "pick_clean_then_place_in_recep-Fork-None-Drawer-8/trial_T20190908_132152_999725#5", "delta_pred": "", "delta_gold": "You put the fork 1 in the drawer 4. The drawer 4 is now open."}
+{"id": "pick_clean_then_place_in_recep-Ladle-None-CounterTop-14/trial_T20190909_113844_191747#0", "delta_pred": "", "delta_gold": "You move to the countertop 1."}
+{"id": "pick_clean_then_place_in_recep-Ladle-None-CounterTop-14/trial_T20190909_113844_191747#1", "delta_pred": "", "delta_gold": "You pick up the ladle 1 from the countertop 1."}
+{"id": "pick_clean_then_place_in_recep-Ladle-None-CounterTop-14/trial_T20190909_113844_191747#2", "delta_pred": "", "delta_gold": "You move from the countertop 1 to the sinkbasin 1."}
+{"id": "pick_clean_then_place_in_recep-Ladle-None-CounterTop-14/trial_T20190909_113844_191747#3", "delta_pred": "", "delta_gold": "The ladle 1 is now clean."}
+{"id": "pick_clean_then_place_in_recep-Ladle-None-CounterTop-14/trial_T20190909_113844_191747#4", "delta_pred": "", "delta_gold": "You move from the sinkbasin 1 to the countertop 2."}
+{"id": "pick_clean_then_place_in_recep-Ladle-None-CounterTop-14/trial_T20190909_113844_191747#5", "delta_pred": "", "delta_gold": "You put the ladle 1 on the countertop 2."}
+{"id": "pick_clean_then_place_in_recep-Ladle-None-CounterTop-8/trial_T20190909_121908_219603#0", "delta_pred": "", "delta_gold": "You move to the countertop 3."}
+{"id": "pick_clean_then_place_in_recep-Ladle-None-CounterTop-8/trial_T20190909_121908_219603#1", "delta_pred": "", "delta_gold": "You pick up the ladle 1 from the countertop 3."}
+{"id": "pick_clean_then_place_in_recep-Ladle-None-CounterTop-8/trial_T20190909_121908_219603#2", "delta_pred": "", "delta_gold": "You move from the countertop 3 to the sinkbasin 1."}
+{"id": "pick_clean_then_place_in_recep-Ladle-None-CounterTop-8/trial_T20190909_121908_219603#3", "delta_pred": "", "delta_gold": "The ladle 1 is now clean."}
+{"id": "pick_clean_then_place_in_recep-Ladle-None-CounterTop-8/trial_T20190909_121908_219603#4", "delta_pred": "", "delta_gold": "You move from the sinkbasin 1 to the countertop 2."}
+{"id": "pick_clean_then_place_in_recep-Ladle-None-CounterTop-8/trial_T20190909_121908_219603#5", "delta_pred": "", "delta_gold": "You put the ladle 1 on the countertop 2."}
+{"id": "pick_clean_then_place_in_recep-Ladle-None-DiningTable-16/trial_T20190909_183724_205399#0", "delta_pred": "", "delta_gold": "You move to the diningtable 1."}
+{"id": "pick_clean_then_place_in_recep-Ladle-None-DiningTable-16/trial_T20190909_183724_205399#1", "delta_pred": "", "delta_gold": "You pick up the ladle 1 from the diningtable 1."}
+{"id": "pick_clean_then_place_in_recep-Ladle-None-DiningTable-16/trial_T20190909_183724_205399#2", "delta_pred": "", "delta_gold": "You move from the diningtable 1 to the sinkbasin 1."}
+{"id": "pick_clean_then_place_in_recep-Ladle-None-DiningTable-16/trial_T20190909_183724_205399#3", "delta_pred": "", "delta_gold": "The ladle 1 is now clean."}
+{"id": "pick_clean_then_place_in_recep-Ladle-None-DiningTable-16/trial_T20190909_183724_205399#4", "delta_pred": "", "delta_gold": "You move from the sinkbasin 1 to the diningtable 1."}
+{"id": "pick_clean_then_place_in_recep-Ladle-None-DiningTable-16/trial_T20190909_183724_205399#5", "delta_pred": "", "delta_gold": "You put the ladle 1 on the diningtable 1."}
+{"id": "pick_clean_then_place_in_recep-Ladle-None-DiningTable-27/trial_T20190911_131350_027076#0", "delta_pred": "", "delta_gold": "You move to the diningtable 1."}
+{"id": "pick_clean_then_place_in_recep-Ladle-None-DiningTable-27/trial_T20190911_131350_027076#1", "delta_pred": "", "delta_gold": "You pick up the ladle 1 from the diningtable 1."}
+{"id": "pick_clean_then_place_in_recep-Ladle-None-DiningTable-27/trial_T20190911_131350_027076#2", "delta_pred": "", "delta_gold": "You move from the diningtable 1 to the sinkbasin 1."}
+{"id": "pick_clean_then_place_in_recep-Ladle-None-DiningTable-27/trial_T20190911_131350_027076#3", "delta_pred": "", "delta_gold": "The ladle 1 is now clean."}
+{"id": "pick_clean_then_place_in_recep-Ladle-None-DiningTable-27/trial_T20190911_131350_027076#4", "delta_pred": "", "delta_gold": "You move from the sinkbasin 1 to the diningtable 1."}
+{"id": "pick_clean_then_place_in_recep-Ladle-None-DiningTable-27/trial_T20190911_131350_027076#5", "delta_pred": "", "delta_gold": "You put the ladle 1 on the diningtable 1."}
+{"id": "pick_clean_then_place_in_recep-Ladle-None-DiningTable-4/trial_T20190909_164840_568811#0", "delta_pred": "", "delta_gold": "You move to the diningtable 1."}
+{"id": "pick_clean_then_place_in_recep-Ladle-None-DiningTable-4/trial_T20190909_164840_568811#1", "delta_pred": "", "delta_gold": "You pick up the ladle 2 from the diningtable 1."}
+{"id": "pick_clean_then_place_in_recep-Ladle-None-DiningTable-4/trial_T20190909_164840_568811#2", "delta_pred": "", "delta_gold": "You move from the diningtable 1 to the sinkbasin 1."}
+{"id": "pick_clean_then_place_in_recep-Ladle-None-DiningTable-4/trial_T20190909_164840_568811#3", "delta_pred": "", "delta_gold": "The ladle 2 is now clean."}
+{"id": "pick_clean_then_place_in_recep-Ladle-None-DiningTable-4/trial_T20190909_164840_568811#4", "delta_pred": "", "delta_gold": "You move from the sinkbasin 1 to the diningtable 1."}
+{"id": "pick_clean_then_place_in_recep-Ladle-None-DiningTable-4/trial_T20190909_164840_568811#5", "delta_pred": "", "delta_gold": "You put the ladle 2 on the diningtable 1."}
+{"id": "pick_clean_then_place_in_recep-Lettuce-None-CounterTop-16/trial_T20190909_051630_092360#0", "delta_pred": "", "delta_gold": "You move to the diningtable 1."}
+{"id": "pick_clean_then_place_in_recep-Lettuce-None-CounterTop-16/trial_T20190909_051630_092360#1", "delta_pred": "", "delta_gold": "You pick up the lettuce 1 from the diningtable 1."}
+{"id": "pick_clean_then_place_in_recep-Lettuce-None-CounterTop-16/trial_T20190909_051630_092360#2", "delta_pred": "", "delta_gold": "You move from the diningtable 1 to the sinkbasin 1."}
+{"id": "pick_clean_then_place_in_recep-Lettuce-None-CounterTop-16/trial_T20190909_051630_092360#3", "delta_pred": "", "delta_gold": "The lettuce 1 is now clean."}
+{"id": "pick_clean_then_place_in_recep-Lettuce-None-CounterTop-16/trial_T20190909_051630_092360#4", "delta_pred": "", "delta_gold": "You move from the sinkbasin 1 to the countertop 2."}
+{"id": "pick_clean_then_place_in_recep-Lettuce-None-CounterTop-16/trial_T20190909_051630_092360#5", "delta_pred": "", "delta_gold": "You put the lettuce 1 on the countertop 2."}
+{"id": "pick_clean_then_place_in_recep-Lettuce-None-Fridge-19/trial_T20190908_100138_446072#0", "delta_pred": "", "delta_gold": "You move to the countertop 1."}
+{"id": "pick_clean_then_place_in_recep-Lettuce-None-Fridge-19/trial_T20190908_100138_446072#1", "delta_pred": "", "delta_gold": "You pick up the lettuce 1 from the countertop 1."}
+{"id": "pick_clean_then_place_in_recep-Lettuce-None-Fridge-19/trial_T20190908_100138_446072#2", "delta_pred": "", "delta_gold": "You move from the countertop 1 to the sinkbasin 1."}
+{"id": "pick_clean_then_place_in_recep-Lettuce-None-Fridge-19/trial_T20190908_100138_446072#3", "delta_pred": "", "delta_gold": "The lettuce 1 is now clean."}
+{"id": "pick_clean_then_place_in_recep-Lettuce-None-Fridge-19/trial_T20190908_100138_446072#4", "delta_pred": "", "delta_gold": "You move from the sinkbasin 1 to the fridge 1."}
+{"id": "pick_clean_then_place_in_recep-Lettuce-None-Fridge-19/trial_T20190908_100138_446072#5", "delta_pred": "", "delta_gold": "You put the lettuce 1 in the fridge 1. The fridge 1 is now open."}
+{"id": "pick_clean_then_place_in_recep-Mug-None-CoffeeMachine-26/trial_T20190907_233056_022802#0", "delta_pred": "", "delta_gold": "You move to the coffeemachine 1."}
+{"id": "pick_clean_then_place_in_recep-Mug-None-CoffeeMachine-26/trial_T20190907_233056_022802#1", "delta_pred": "", "delta_gold": "You pick up the mug 2 from the coffeemachine 1."}
+{"id": "pick_clean_then_place_in_recep-Mug-None-CoffeeMachine-26/trial_T20190907_233056_022802#2", "delta_pred": "", "delta_gold": "You move from the coffeemachine 1 to the sinkbasin 1."}
+{"id": "pick_clean_then_place_in_recep-Mug-None-CoffeeMachine-26/trial_T20190907_233056_022802#3", "delta_pred": "", "delta_gold": "The mug 2 is now clean."}
+{"id": "pick_clean_then_place_in_recep-Mug-None-CoffeeMachine-26/trial_T20190907_233056_022802#4", "delta_pred": "", "delta_gold": "You move from the sinkbasin 1 to the coffeemachine 1."}
+{"id": "pick_clean_then_place_in_recep-Mug-None-CoffeeMachine-26/trial_T20190907_233056_022802#5", "delta_pred": "", "delta_gold": "You put the mug 2 on the coffeemachine 1."}
+{"id": "pick_clean_then_place_in_recep-Plate-None-CounterTop-19/trial_T20190908_212725_836398#0", "delta_pred": "", "delta_gold": "You move to the countertop 1."}
+{"id": "pick_clean_then_place_in_recep-Plate-None-CounterTop-19/trial_T20190908_212725_836398#1", "delta_pred": "", "delta_gold": "You pick up the plate 3 from the countertop 1."}
+{"id": "pick_clean_then_place_in_recep-Plate-None-CounterTop-19/trial_T20190908_212725_836398#2", "delta_pred": "", "delta_gold": "You move from the countertop 1 to the sinkbasin 1."}
+{"id": "pick_clean_then_place_in_recep-Plate-None-CounterTop-19/trial_T20190908_212725_836398#3", "delta_pred": "", "delta_gold": "The plate 3 is now clean."}
+{"id": "pick_clean_then_place_in_recep-Plate-None-CounterTop-19/trial_T20190908_212725_836398#4", "delta_pred": "", "delta_gold": "You move from the sinkbasin 1 to the countertop 1."}
+{"id": "pick_clean_then_place_in_recep-Plate-None-CounterTop-19/trial_T20190908_212725_836398#5", "delta_pred": "", "delta_gold": "You put the plate 3 on the countertop 1."}
+{"id": "pick_clean_then_place_in_recep-Plate-None-Fridge-5/trial_T20190909_112854_740612#0", "delta_pred": "", "delta_gold": "You move to the countertop 3."}
+{"id": "pick_clean_then_place_in_recep-Plate-None-Fridge-5/trial_T20190909_112854_740612#1", "delta_pred": "", "delta_gold": "You pick up the plate 2 from the countertop 3."}
+{"id": "pick_clean_then_place_in_recep-Plate-None-Fridge-5/trial_T20190909_112854_740612#2", "delta_pred": "", "delta_gold": "You move from the countertop 3 to the sinkbasin 1."}
+{"id": "pick_clean_then_place_in_recep-Plate-None-Fridge-5/trial_T20190909_112854_740612#3", "delta_pred": "", "delta_gold": "The plate 2 is now clean."}
+{"id": "pick_clean_then_place_in_recep-Plate-None-Fridge-5/trial_T20190909_112854_740612#4", "delta_pred": "", "delta_gold": "You move from the sinkbasin 1 to the fridge 1."}
+{"id": "pick_clean_then_place_in_recep-Plate-None-Fridge-5/trial_T20190909_112854_740612#5", "delta_pred": "", "delta_gold": "You put the plate 2 in the fridge 1. The fridge 1 is now open."}
+{"id": "pick_clean_then_place_in_recep-SoapBar-None-Cabinet-402/trial_T20190908_055221_984342#0", "delta_pred": "", "delta_gold": "You move to the garbagecan 1."}
+{"id": "pick_clean_then_place_in_recep-SoapBar-None-Cabinet-402/trial_T20190908_055221_984342#1", "delta_pred": "", "delta_gold": "You pick up the soapbar 4 from the garbagecan 1."}
+{"id": "pick_clean_then_place_in_recep-SoapBar-None-Cabinet-402/trial_T20190908_055221_984342#2", "delta_pred": "", "delta_gold": "You move from the garbagecan 1 to the sinkbasin 2."}
+{"id": "pick_clean_then_place_in_recep-SoapBar-None-Cabinet-402/trial_T20190908_055221_984342#3", "delta_pred": "", "delta_gold": "The soapbar 4 is now clean."}
+{"id": "pick_clean_then_place_in_recep-SoapBar-None-Cabinet-402/trial_T20190908_055221_984342#4", "delta_pred": "", "delta_gold": "You move from the sinkbasin 2 to the cabinet 4."}
+{"id": "pick_clean_then_place_in_recep-SoapBar-None-Cabinet-402/trial_T20190908_055221_984342#5", "delta_pred": "", "delta_gold": "You put the soapbar 4 in the cabinet 4. The cabinet 4 is now open."}
+{"id": "pick_clean_then_place_in_recep-SoapBar-None-Drawer-423/trial_T20190906_202340_749336#0", "delta_pred": "", "delta_gold": "You move to the countertop 2."}
+{"id": "pick_clean_then_place_in_recep-SoapBar-None-Drawer-423/trial_T20190906_202340_749336#1", "delta_pred": "", "delta_gold": "You pick up the soapbar 3 from the countertop 2."}
+{"id": "pick_clean_then_place_in_recep-SoapBar-None-Drawer-423/trial_T20190906_202340_749336#2", "delta_pred": "", "delta_gold": "You move from the countertop 2 to the sinkbasin 2."}
+{"id": "pick_clean_then_place_in_recep-SoapBar-None-Drawer-423/trial_T20190906_202340_749336#3", "delta_pred": "", "delta_gold": "The soapbar 3 is now clean."}
+{"id": "pick_clean_then_place_in_recep-SoapBar-None-Drawer-423/trial_T20190906_202340_749336#4", "delta_pred": "", "delta_gold": "You move from the sinkbasin 2 to the drawer 6."}
+{"id": "pick_clean_then_place_in_recep-SoapBar-None-Drawer-423/trial_T20190906_202340_749336#5", "delta_pred": "", "delta_gold": "You put the soapbar 3 in the drawer 6. The drawer 6 is now open."}
+{"id": "pick_clean_then_place_in_recep-SoapBar-None-Toilet-410/trial_T20190906_201106_979461#0", "delta_pred": "", "delta_gold": "You move to the garbagecan 1."}
+{"id": "pick_clean_then_place_in_recep-SoapBar-None-Toilet-410/trial_T20190906_201106_979461#1", "delta_pred": "", "delta_gold": "You pick up the soapbar 3 from the garbagecan 1."}
+{"id": "pick_clean_then_place_in_recep-SoapBar-None-Toilet-410/trial_T20190906_201106_979461#2", "delta_pred": "", "delta_gold": "You move from the garbagecan 1 to the sinkbasin 2."}
+{"id": "pick_clean_then_place_in_recep-SoapBar-None-Toilet-410/trial_T20190906_201106_979461#3", "delta_pred": "", "delta_gold": "The soapbar 3 is now clean."}
+{"id": "pick_clean_then_place_in_recep-SoapBar-None-Toilet-410/trial_T20190906_201106_979461#4", "delta_pred": "", "delta_gold": "You move from the sinkbasin 2 to the toilet 1."}
+{"id": "pick_clean_then_place_in_recep-SoapBar-None-Toilet-410/trial_T20190906_201106_979461#5", "delta_pred": "", "delta_gold": "You put the soapbar 3 on the toilet 1."}
+{"id": "pick_clean_then_place_in_recep-SoapBar-None-Toilet-428/trial_T20190907_041436_588106#0", "delta_pred": "", "delta_gold": "You move to the countertop 1."}
+{"id": "pick_clean_then_place_in_recep-SoapBar-None-Toilet-428/trial_T20190907_041436_588106#1", "delta_pred": "", "delta_gold": "You pick up the soapbar 3 from the countertop 1."}
+{"id": "pick_clean_then_place_in_recep-SoapBar-None-Toilet-428/trial_T20190907_041436_588106#2", "delta_pred": "", "delta_gold": "You move from the countertop 1 to the sinkbasin 2."}
+{"id": "pick_clean_then_place_in_recep-SoapBar-None-Toilet-428/trial_T20190907_041436_588106#3", "delta_pred": "", "delta_gold": "The soapbar 3 is now clean."}
+{"id": "pick_clean_then_place_in_recep-SoapBar-None-Toilet-428/trial_T20190907_041436_588106#4", "delta_pred": "", "delta_gold": "You move from the sinkbasin 2 to the toilet 1."}
+{"id": "pick_clean_then_place_in_recep-SoapBar-None-Toilet-428/trial_T20190907_041436_588106#5", "delta_pred": "", "delta_gold": "You put the soapbar 3 on the toilet 1."}
+{"id": "pick_clean_then_place_in_recep-Spatula-None-DiningTable-4/trial_T20190909_002804_564168#0", "delta_pred": "", "delta_gold": "You move to the diningtable 1."}
+{"id": "pick_clean_then_place_in_recep-Spatula-None-DiningTable-4/trial_T20190909_002804_564168#1", "delta_pred": "", "delta_gold": "You pick up the spatula 2 from the diningtable 1."}
+{"id": "pick_clean_then_place_in_recep-Spatula-None-DiningTable-4/trial_T20190909_002804_564168#2", "delta_pred": "", "delta_gold": "You move from the diningtable 1 to the sinkbasin 1."}
+{"id": "pick_clean_then_place_in_recep-Spatula-None-DiningTable-4/trial_T20190909_002804_564168#3", "delta_pred": "", "delta_gold": "The spatula 2 is now clean."}
+{"id": "pick_clean_then_place_in_recep-Spatula-None-DiningTable-4/trial_T20190909_002804_564168#4", "delta_pred": "", "delta_gold": "You move from the sinkbasin 1 to the diningtable 1."}
+{"id": "pick_clean_then_place_in_recep-Spatula-None-DiningTable-4/trial_T20190909_002804_564168#5", "delta_pred": "", "delta_gold": "You put the spatula 2 on the diningtable 1."}
+{"id": "pick_clean_then_place_in_recep-Tomato-None-CounterTop-25/trial_T20190909_012550_586494#0", "delta_pred": "", "delta_gold": "You move to the fridge 1."}
+{"id": "pick_clean_then_place_in_recep-Tomato-None-CounterTop-25/trial_T20190909_012550_586494#1", "delta_pred": "", "delta_gold": "You pick up the tomato 1 from the fridge 1. The fridge 1 is now open."}
+{"id": "pick_clean_then_place_in_recep-Tomato-None-CounterTop-25/trial_T20190909_012550_586494#2", "delta_pred": "", "delta_gold": "You move from the fridge 1 to the sinkbasin 1."}
+{"id": "pick_clean_then_place_in_recep-Tomato-None-CounterTop-25/trial_T20190909_012550_586494#3", "delta_pred": "", "delta_gold": "The tomato 1 is now clean."}
+{"id": "pick_clean_then_place_in_recep-Tomato-None-CounterTop-25/trial_T20190909_012550_586494#4", "delta_pred": "", "delta_gold": "You move from the sinkbasin 1 to the countertop 1."}
+{"id": "pick_clean_then_place_in_recep-Tomato-None-CounterTop-25/trial_T20190909_012550_586494#5", "delta_pred": "", "delta_gold": "You put the tomato 1 on the countertop 1."}
+{"id": "pick_cool_then_place_in_recep-Apple-None-CounterTop-14/trial_T20190909_044933_815840#0", "delta_pred": "", "delta_gold": "You move to the microwave 1."}
+{"id": "pick_cool_then_place_in_recep-Apple-None-CounterTop-14/trial_T20190909_044933_815840#1", "delta_pred": "", "delta_gold": "You pick up the apple 1 from the microwave 1. The microwave 1 is now open."}
+{"id": "pick_cool_then_place_in_recep-Apple-None-CounterTop-14/trial_T20190909_044933_815840#2", "delta_pred": "", "delta_gold": "You move from the microwave 1 to the fridge 1."}
+{"id": "pick_cool_then_place_in_recep-Apple-None-CounterTop-14/trial_T20190909_044933_815840#3", "delta_pred": "", "delta_gold": "The apple 1 is now cold."}
+{"id": "pick_cool_then_place_in_recep-Apple-None-CounterTop-14/trial_T20190909_044933_815840#4", "delta_pred": "", "delta_gold": "You move from the fridge 1 to the countertop 2."}
+{"id": "pick_cool_then_place_in_recep-Apple-None-CounterTop-14/trial_T20190909_044933_815840#5", "delta_pred": "", "delta_gold": "You put the apple 1 on the countertop 2."}
+{"id": "pick_cool_then_place_in_recep-Apple-None-GarbageCan-2/trial_T20190906_195943_081289#0", "delta_pred": "", "delta_gold": "You move to the countertop 2."}
+{"id": "pick_cool_then_place_in_recep-Apple-None-GarbageCan-2/trial_T20190906_195943_081289#1", "delta_pred": "", "delta_gold": "You pick up the apple 1 from the countertop 2."}
+{"id": "pick_cool_then_place_in_recep-Apple-None-GarbageCan-2/trial_T20190906_195943_081289#2", "delta_pred": "", "delta_gold": "You move from the countertop 2 to the fridge 1."}
+{"id": "pick_cool_then_place_in_recep-Apple-None-GarbageCan-2/trial_T20190906_195943_081289#3", "delta_pred": "", "delta_gold": "The apple 1 is now cold."}
+{"id": "pick_cool_then_place_in_recep-Apple-None-GarbageCan-2/trial_T20190906_195943_081289#4", "delta_pred": "", "delta_gold": "You move from the fridge 1 to the garbagecan 1."}
+{"id": "pick_cool_then_place_in_recep-Apple-None-GarbageCan-2/trial_T20190906_195943_081289#5", "delta_pred": "", "delta_gold": "You put the apple 1 in the garbagecan 1."}
+{"id": "pick_cool_then_place_in_recep-Apple-None-Microwave-19/trial_T20190906_210937_878489#0", "delta_pred": "", "delta_gold": "You move to the diningtable 1."}
+{"id": "pick_cool_then_place_in_recep-Apple-None-Microwave-19/trial_T20190906_210937_878489#1", "delta_pred": "", "delta_gold": "You pick up the apple 1 from the diningtable 1."}
+{"id": "pick_cool_then_place_in_recep-Apple-None-Microwave-19/trial_T20190906_210937_878489#2", "delta_pred": "", "delta_gold": "You move from the diningtable 1 to the fridge 1."}
+{"id": "pick_cool_then_place_in_recep-Apple-None-Microwave-19/trial_T20190906_210937_878489#3", "delta_pred": "", "delta_gold": "The apple 1 is now cold."}
+{"id": "pick_cool_then_place_in_recep-Apple-None-Microwave-19/trial_T20190906_210937_878489#4", "delta_pred": "", "delta_gold": "You move from the fridge 1 to the microwave 1."}
+{"id": "pick_cool_then_place_in_recep-Apple-None-Microwave-19/trial_T20190906_210937_878489#5", "delta_pred": "", "delta_gold": "You put the apple 1 in the microwave 1. The microwave 1 is now open."}
+{"id": "pick_cool_then_place_in_recep-Apple-None-Microwave-5/trial_T20190908_150807_823817#0", "delta_pred": "", "delta_gold": "You move to the countertop 2."}
+{"id": "pick_cool_then_place_in_recep-Apple-None-Microwave-5/trial_T20190908_150807_823817#1", "delta_pred": "", "delta_gold": "You pick up the apple 1 from the countertop 2."}
+{"id": "pick_cool_then_place_in_recep-Apple-None-Microwave-5/trial_T20190908_150807_823817#2", "delta_pred": "", "delta_gold": "You move from the countertop 2 to the fridge 1."}
+{"id": "pick_cool_then_place_in_recep-Apple-None-Microwave-5/trial_T20190908_150807_823817#3", "delta_pred": "", "delta_gold": "The apple 1 is now cold."}
+{"id": "pick_cool_then_place_in_recep-Apple-None-Microwave-5/trial_T20190908_150807_823817#4", "delta_pred": "", "delta_gold": "You move from the fridge 1 to the microwave 1."}
+{"id": "pick_cool_then_place_in_recep-Apple-None-Microwave-5/trial_T20190908_150807_823817#5", "delta_pred": "", "delta_gold": "You put the apple 1 in the microwave 1. The microwave 1 is now open."}
+{"id": "pick_cool_then_place_in_recep-Bowl-None-Cabinet-20/trial_T20190909_112912_154874#0", "delta_pred": "", "delta_gold": "You move to the diningtable 1."}
+{"id": "pick_cool_then_place_in_recep-Bowl-None-Cabinet-20/trial_T20190909_112912_154874#1", "delta_pred": "", "delta_gold": "You pick up the bowl 1 from the diningtable 1."}
+{"id": "pick_cool_then_place_in_recep-Bowl-None-Cabinet-20/trial_T20190909_112912_154874#2", "delta_pred": "", "delta_gold": "You move from the diningtable 1 to the fridge 1."}
+{"id": "pick_cool_then_place_in_recep-Bowl-None-Cabinet-20/trial_T20190909_112912_154874#3", "delta_pred": "", "delta_gold": "The bowl 1 is now cold."}
+{"id": "pick_cool_then_place_in_recep-Bowl-None-Cabinet-20/trial_T20190909_112912_154874#4", "delta_pred": "", "delta_gold": "You move from the fridge 1 to the cabinet 12."}
+{"id": "pick_cool_then_place_in_recep-Bowl-None-Cabinet-20/trial_T20190909_112912_154874#5", "delta_pred": "", "delta_gold": "You put the bowl 1 in the cabinet 12. The cabinet 12 is now open."}
+{"id": "pick_cool_then_place_in_recep-Bread-None-CounterTop-7/trial_T20190909_045605_307949#0", "delta_pred": "", "delta_gold": "You move to the countertop 2."}
+{"id": "pick_cool_then_place_in_recep-Bread-None-CounterTop-7/trial_T20190909_045605_307949#1", "delta_pred": "", "delta_gold": "You pick up the bread 1 from the countertop 2."}
+{"id": "pick_cool_then_place_in_recep-Bread-None-CounterTop-7/trial_T20190909_045605_307949#2", "delta_pred": "", "delta_gold": "You move from the countertop 2 to the fridge 1."}
+{"id": "pick_cool_then_place_in_recep-Bread-None-CounterTop-7/trial_T20190909_045605_307949#3", "delta_pred": "", "delta_gold": "The bread 1 is now cold."}
+{"id": "pick_cool_then_place_in_recep-Bread-None-CounterTop-7/trial_T20190909_045605_307949#4", "delta_pred": "", "delta_gold": "You move from the fridge 1 to the countertop 1."}
+{"id": "pick_cool_then_place_in_recep-Bread-None-CounterTop-7/trial_T20190909_045605_307949#5", "delta_pred": "", "delta_gold": "You put the bread 1 on the countertop 1."}
+{"id": "pick_cool_then_place_in_recep-Cup-None-Microwave-17/trial_T20190906_192817_654400#0", "delta_pred": "", "delta_gold": "You move to the microwave 1."}
+{"id": "pick_cool_then_place_in_recep-Cup-None-Microwave-17/trial_T20190906_192817_654400#1", "delta_pred": "", "delta_gold": "You pick up the cup 1 from the microwave 1. The microwave 1 is now open."}
+{"id": "pick_cool_then_place_in_recep-Cup-None-Microwave-17/trial_T20190906_192817_654400#2", "delta_pred": "", "delta_gold": "You move from the microwave 1 to the fridge 1."}
+{"id": "pick_cool_then_place_in_recep-Cup-None-Microwave-17/trial_T20190906_192817_654400#3", "delta_pred": "", "delta_gold": "The cup 1 is now cold."}
+{"id": "pick_cool_then_place_in_recep-Cup-None-Microwave-17/trial_T20190906_192817_654400#4", "delta_pred": "", "delta_gold": "You move from the fridge 1 to the microwave 1."}
+{"id": "pick_cool_then_place_in_recep-Cup-None-Microwave-17/trial_T20190906_192817_654400#5", "delta_pred": "", "delta_gold": "You put the cup 1 in the microwave 1."}
+{"id": "pick_cool_then_place_in_recep-Cup-None-SideTable-21/trial_T20190906_192823_237997#0", "delta_pred": "", "delta_gold": "You move to the diningtable 3."}
+{"id": "pick_cool_then_place_in_recep-Cup-None-SideTable-21/trial_T20190906_192823_237997#1", "delta_pred": "", "delta_gold": "You pick up the cup 4 from the diningtable 3."}
+{"id": "pick_cool_then_place_in_recep-Cup-None-SideTable-21/trial_T20190906_192823_237997#2", "delta_pred": "", "delta_gold": "You move from the diningtable 3 to the fridge 1."}
+{"id": "pick_cool_then_place_in_recep-Cup-None-SideTable-21/trial_T20190906_192823_237997#3", "delta_pred": "", "delta_gold": "The cup 4 is now cold."}
+{"id": "pick_cool_then_place_in_recep-Cup-None-SideTable-21/trial_T20190906_192823_237997#4", "delta_pred": "", "delta_gold": "You move from the fridge 1 to the sidetable 1."}
+{"id": "pick_cool_then_place_in_recep-Cup-None-SideTable-21/trial_T20190906_192823_237997#5", "delta_pred": "", "delta_gold": "You put the cup 4 on the sidetable 1."}
+{"id": "pick_cool_then_place_in_recep-Egg-None-Microwave-24/trial_T20190908_234112_645480#0", "delta_pred": "", "delta_gold": "You move to the diningtable 1."}
+{"id": "pick_cool_then_place_in_recep-Egg-None-Microwave-24/trial_T20190908_234112_645480#1", "delta_pred": "", "delta_gold": "You pick up the egg 1 from the diningtable 1."}
+{"id": "pick_cool_then_place_in_recep-Egg-None-Microwave-24/trial_T20190908_234112_645480#2", "delta_pred": "", "delta_gold": "You move from the diningtable 1 to the fridge 1."}
+{"id": "pick_cool_then_place_in_recep-Egg-None-Microwave-24/trial_T20190908_234112_645480#3", "delta_pred": "", "delta_gold": "The egg 1 is now cold."}
+{"id": "pick_cool_then_place_in_recep-Egg-None-Microwave-24/trial_T20190908_234112_645480#4", "delta_pred": "", "delta_gold": "You move from the fridge 1 to the microwave 1."}
+{"id": "pick_cool_then_place_in_recep-Egg-None-Microwave-24/trial_T20190908_234112_645480#5", "delta_pred": "", "delta_gold": "You put the egg 1 in the microwave 1. The microwave 1 is now open."}
+{"id": "pick_cool_then_place_in_recep-Lettuce-None-CounterTop-1/trial_T20190908_042713_075616#0", "delta_pred": "", "delta_gold": "You move to the countertop 1."}
+{"id": "pick_cool_then_place_in_recep-Lettuce-None-CounterTop-1/trial_T20190908_042713_075616#1", "delta_pred": "", "delta_gold": "You pick up the lettuce 1 from the countertop 1."}
+{"id": "pick_cool_then_place_in_recep-Lettuce-None-CounterTop-1/trial_T20190908_042713_075616#2", "delta_pred": "", "delta_gold": "You move from the countertop 1 to the fridge 1."}
+{"id": "pick_cool_then_place_in_recep-Lettuce-None-CounterTop-1/trial_T20190908_042713_075616#3", "delta_pred": "", "delta_gold": "The lettuce 1 is now cold."}
+{"id": "pick_cool_then_place_in_recep-Lettuce-None-CounterTop-1/trial_T20190908_042713_075616#4", "delta_pred": "", "delta_gold": "You move from the fridge 1 to the countertop 2."}
+{"id": "pick_cool_then_place_in_recep-Lettuce-None-CounterTop-1/trial_T20190908_042713_075616#5", "delta_pred": "", "delta_gold": "You put the lettuce 1 on the countertop 2."}
+{"id": "pick_cool_then_place_in_recep-Lettuce-None-CounterTop-11/trial_T20190908_222555_651605#0", "delta_pred": "", "delta_gold": "You move to the countertop 3."}
+{"id": "pick_cool_then_place_in_recep-Lettuce-None-CounterTop-11/trial_T20190908_222555_651605#1", "delta_pred": "", "delta_gold": "You pick up the lettuce 1 from the countertop 3."}
+{"id": "pick_cool_then_place_in_recep-Lettuce-None-CounterTop-11/trial_T20190908_222555_651605#2", "delta_pred": "", "delta_gold": "You move from the countertop 3 to the fridge 1."}
+{"id": "pick_cool_then_place_in_recep-Lettuce-None-CounterTop-11/trial_T20190908_222555_651605#3", "delta_pred": "", "delta_gold": "The lettuce 1 is now cold."}
+{"id": "pick_cool_then_place_in_recep-Lettuce-None-CounterTop-11/trial_T20190908_222555_651605#4", "delta_pred": "", "delta_gold": "You move from the fridge 1 to the countertop 2."}
+{"id": "pick_cool_then_place_in_recep-Lettuce-None-CounterTop-11/trial_T20190908_222555_651605#5", "delta_pred": "", "delta_gold": "You put the lettuce 1 on the countertop 2."}
+{"id": "pick_cool_then_place_in_recep-Mug-None-CoffeeMachine-16/trial_T20190908_184242_348366#0", "delta_pred": "", "delta_gold": "You move to the coffeemachine 1."}
+{"id": "pick_cool_then_place_in_recep-Mug-None-CoffeeMachine-16/trial_T20190908_184242_348366#1", "delta_pred": "", "delta_gold": "You pick up the mug 1 from the coffeemachine 1."}
+{"id": "pick_cool_then_place_in_recep-Mug-None-CoffeeMachine-16/trial_T20190908_184242_348366#2", "delta_pred": "", "delta_gold": "You move from the coffeemachine 1 to the fridge 1."}
+{"id": "pick_cool_then_place_in_recep-Mug-None-CoffeeMachine-16/trial_T20190908_184242_348366#3", "delta_pred": "", "delta_gold": "The mug 1 is now cold."}
+{"id": "pick_cool_then_place_in_recep-Mug-None-CoffeeMachine-16/trial_T20190908_184242_348366#4", "delta_pred": "", "delta_gold": "You move from the fridge 1 to the coffeemachine 1."}
+{"id": "pick_cool_then_place_in_recep-Mug-None-CoffeeMachine-16/trial_T20190908_184242_348366#5", "delta_pred": "", "delta_gold": "You put the mug 1 on the coffeemachine 1."}
+{"id": "pick_cool_then_place_in_recep-Pan-None-DiningTable-7/trial_T20190908_232648_241836#0", "delta_pred": "", "delta_gold": "You move to the stoveburner 4."}
+{"id": "pick_cool_then_place_in_recep-Pan-None-DiningTable-7/trial_T20190908_232648_241836#1", "delta_pred": "", "delta_gold": "You pick up the pan 1 from the stoveburner 4."}
+{"id": "pick_cool_then_place_in_recep-Pan-None-DiningTable-7/trial_T20190908_232648_241836#2", "delta_pred": "", "delta_gold": "You move from the stoveburner 4 to the fridge 1."}
+{"id": "pick_cool_then_place_in_recep-Pan-None-DiningTable-7/trial_T20190908_232648_241836#3", "delta_pred": "", "delta_gold": "The pan 1 is now cold."}
+{"id": "pick_cool_then_place_in_recep-Pan-None-DiningTable-7/trial_T20190908_232648_241836#4", "delta_pred": "", "delta_gold": "You move from the fridge 1 to the diningtable 1."}
+{"id": "pick_cool_then_place_in_recep-Pan-None-DiningTable-7/trial_T20190908_232648_241836#5", "delta_pred": "", "delta_gold": "You put the pan 1 on the diningtable 1."}
+{"id": "pick_cool_then_place_in_recep-Pan-None-StoveBurner-18/trial_T20190906_181023_216915#0", "delta_pred": "", "delta_gold": "You move to the stoveburner 3."}
+{"id": "pick_cool_then_place_in_recep-Pan-None-StoveBurner-18/trial_T20190906_181023_216915#1", "delta_pred": "", "delta_gold": "You pick up the pan 1 from the stoveburner 3."}
+{"id": "pick_cool_then_place_in_recep-Pan-None-StoveBurner-18/trial_T20190906_181023_216915#2", "delta_pred": "", "delta_gold": "You move from the stoveburner 3 to the fridge 1."}
+{"id": "pick_cool_then_place_in_recep-Pan-None-StoveBurner-18/trial_T20190906_181023_216915#3", "delta_pred": "", "delta_gold": "The pan 1 is now cold."}
+{"id": "pick_cool_then_place_in_recep-Pan-None-StoveBurner-18/trial_T20190906_181023_216915#4", "delta_pred": "", "delta_gold": "You move from the fridge 1 to the stoveburner 1."}
+{"id": "pick_cool_then_place_in_recep-Pan-None-StoveBurner-18/trial_T20190906_181023_216915#5", "delta_pred": "", "delta_gold": "You put the pan 1 on the stoveburner 1."}
+{"id": "pick_cool_then_place_in_recep-Pan-None-StoveBurner-23/trial_T20190906_215856_374127#0", "delta_pred": "", "delta_gold": "You move to the stoveburner 1."}
+{"id": "pick_cool_then_place_in_recep-Pan-None-StoveBurner-23/trial_T20190906_215856_374127#1", "delta_pred": "", "delta_gold": "You pick up the pan 1 from the stoveburner 1."}
+{"id": "pick_cool_then_place_in_recep-Pan-None-StoveBurner-23/trial_T20190906_215856_374127#2", "delta_pred": "", "delta_gold": "You move from the stoveburner 1 to the fridge 1."}
+{"id": "pick_cool_then_place_in_recep-Pan-None-StoveBurner-23/trial_T20190906_215856_374127#3", "delta_pred": "", "delta_gold": "The pan 1 is now cold."}
+{"id": "pick_cool_then_place_in_recep-Pan-None-StoveBurner-23/trial_T20190906_215856_374127#4", "delta_pred": "", "delta_gold": "You move from the fridge 1 to the stoveburner 1."}
+{"id": "pick_cool_then_place_in_recep-Pan-None-StoveBurner-23/trial_T20190906_215856_374127#5", "delta_pred": "", "delta_gold": "You put the pan 1 on the stoveburner 1."}
+{"id": "pick_cool_then_place_in_recep-Plate-None-Cabinet-27/trial_T20190906_173120_350651#0", "delta_pred": "", "delta_gold": "You move to the diningtable 1."}
+{"id": "pick_cool_then_place_in_recep-Plate-None-Cabinet-27/trial_T20190906_173120_350651#1", "delta_pred": "", "delta_gold": "You pick up the plate 1 from the diningtable 1."}
+{"id": "pick_cool_then_place_in_recep-Plate-None-Cabinet-27/trial_T20190906_173120_350651#2", "delta_pred": "", "delta_gold": "You move from the diningtable 1 to the fridge 1."}
+{"id": "pick_cool_then_place_in_recep-Plate-None-Cabinet-27/trial_T20190906_173120_350651#3", "delta_pred": "", "delta_gold": "The plate 1 is now cold."}
+{"id": "pick_cool_then_place_in_recep-Plate-None-Cabinet-27/trial_T20190906_173120_350651#4", "delta_pred": "", "delta_gold": "You move from the fridge 1 to the cabinet 10."}
+{"id": "pick_cool_then_place_in_recep-Plate-None-Cabinet-27/trial_T20190906_173120_350651#5", "delta_pred": "", "delta_gold": "You put the plate 1 in the cabinet 10. The cabinet 10 is now open."}
+{"id": "pick_cool_then_place_in_recep-Plate-None-Cabinet-7/trial_T20190907_231206_512424#0", "delta_pred": "", "delta_gold": "You move to the shelf 1."}
+{"id": "pick_cool_then_place_in_recep-Plate-None-Cabinet-7/trial_T20190907_231206_512424#1", "delta_pred": "", "delta_gold": "You pick up the plate 1 from the shelf 1."}
+{"id": "pick_cool_then_place_in_recep-Plate-None-Cabinet-7/trial_T20190907_231206_512424#2", "delta_pred": "", "delta_gold": "You move from the shelf 1 to the fridge 1."}
+{"id": "pick_cool_then_place_in_recep-Plate-None-Cabinet-7/trial_T20190907_231206_512424#3", "delta_pred": "", "delta_gold": "The plate 1 is now cold."}
+{"id": "pick_cool_then_place_in_recep-Plate-None-Cabinet-7/trial_T20190907_231206_512424#4", "delta_pred": "", "delta_gold": "You move from the fridge 1 to the cabinet 5."}
+{"id": "pick_cool_then_place_in_recep-Plate-None-Cabinet-7/trial_T20190907_231206_512424#5", "delta_pred": "", "delta_gold": "You put the plate 1 in the cabinet 5. The cabinet 5 is now open."}
+{"id": "pick_cool_then_place_in_recep-Plate-None-CounterTop-1/trial_T20190906_205324_559361#0", "delta_pred": "", "delta_gold": "You move to the countertop 2."}
+{"id": "pick_cool_then_place_in_recep-Plate-None-CounterTop-1/trial_T20190906_205324_559361#1", "delta_pred": "", "delta_gold": "You pick up the plate 1 from the countertop 2."}
+{"id": "pick_cool_then_place_in_recep-Plate-None-CounterTop-1/trial_T20190906_205324_559361#2", "delta_pred": "", "delta_gold": "You move from the countertop 2 to the fridge 1."}
+{"id": "pick_cool_then_place_in_recep-Plate-None-CounterTop-1/trial_T20190906_205324_559361#3", "delta_pred": "", "delta_gold": "The plate 1 is now cold."}
+{"id": "pick_cool_then_place_in_recep-Plate-None-CounterTop-1/trial_T20190906_205324_559361#4", "delta_pred": "", "delta_gold": "You move from the fridge 1 to the countertop 2."}
+{"id": "pick_cool_then_place_in_recep-Plate-None-CounterTop-1/trial_T20190906_205324_559361#5", "delta_pred": "", "delta_gold": "You put the plate 1 on the countertop 2."}
+{"id": "pick_cool_then_place_in_recep-Pot-None-DiningTable-21/trial_T20190909_004531_429065#0", "delta_pred": "", "delta_gold": "You move to the stoveburner 4."}
+{"id": "pick_cool_then_place_in_recep-Pot-None-DiningTable-21/trial_T20190909_004531_429065#1", "delta_pred": "", "delta_gold": "You pick up the pot 1 from the stoveburner 4."}
+{"id": "pick_cool_then_place_in_recep-Pot-None-DiningTable-21/trial_T20190909_004531_429065#2", "delta_pred": "", "delta_gold": "You move from the stoveburner 4 to the fridge 1."}
+{"id": "pick_cool_then_place_in_recep-Pot-None-DiningTable-21/trial_T20190909_004531_429065#3", "delta_pred": "", "delta_gold": "The pot 1 is now cold."}
+{"id": "pick_cool_then_place_in_recep-Pot-None-DiningTable-21/trial_T20190909_004531_429065#4", "delta_pred": "", "delta_gold": "You move from the fridge 1 to the diningtable 2."}
+{"id": "pick_cool_then_place_in_recep-Pot-None-DiningTable-21/trial_T20190909_004531_429065#5", "delta_pred": "", "delta_gold": "You put the pot 1 on the diningtable 2."}
+{"id": "pick_cool_then_place_in_recep-Tomato-None-CounterTop-12/trial_T20190909_063844_274181#0", "delta_pred": "", "delta_gold": "You move to the countertop 3."}
+{"id": "pick_cool_then_place_in_recep-Tomato-None-CounterTop-12/trial_T20190909_063844_274181#1", "delta_pred": "", "delta_gold": "You pick up the tomato 2 from the countertop 3."}
+{"id": "pick_cool_then_place_in_recep-Tomato-None-CounterTop-12/trial_T20190909_063844_274181#2", "delta_pred": "", "delta_gold": "You move from the countertop 3 to the fridge 1."}
+{"id": "pick_cool_then_place_in_recep-Tomato-None-CounterTop-12/trial_T20190909_063844_274181#3", "delta_pred": "", "delta_gold": "The tomato 2 is now cold."}
+{"id": "pick_cool_then_place_in_recep-Tomato-None-CounterTop-12/trial_T20190909_063844_274181#4", "delta_pred": "", "delta_gold": "You move from the fridge 1 to the countertop 3."}
+{"id": "pick_cool_then_place_in_recep-Tomato-None-CounterTop-12/trial_T20190909_063844_274181#5", "delta_pred": "", "delta_gold": "You put the tomato 2 on the countertop 3."}
+{"id": "pick_cool_then_place_in_recep-Tomato-None-GarbageCan-6/trial_T20190909_082934_483899#0", "delta_pred": "", "delta_gold": "You move to the garbagecan 1."}
+{"id": "pick_cool_then_place_in_recep-Tomato-None-GarbageCan-6/trial_T20190909_082934_483899#1", "delta_pred": "", "delta_gold": "You pick up the tomato 1 from the garbagecan 1."}
+{"id": "pick_cool_then_place_in_recep-Tomato-None-GarbageCan-6/trial_T20190909_082934_483899#2", "delta_pred": "", "delta_gold": "You move from the garbagecan 1 to the fridge 1."}
+{"id": "pick_cool_then_place_in_recep-Tomato-None-GarbageCan-6/trial_T20190909_082934_483899#3", "delta_pred": "", "delta_gold": "The tomato 1 is now cold."}
+{"id": "pick_cool_then_place_in_recep-Tomato-None-GarbageCan-6/trial_T20190909_082934_483899#4", "delta_pred": "", "delta_gold": "You move from the fridge 1 to the garbagecan 1."}
+{"id": "pick_cool_then_place_in_recep-Tomato-None-GarbageCan-6/trial_T20190909_082934_483899#5", "delta_pred": "", "delta_gold": "You put the tomato 1 in the garbagecan 1."}
+{"id": "pick_cool_then_place_in_recep-Tomato-None-Microwave-13/trial_T20190910_173916_331859#0", "delta_pred": "", "delta_gold": "You move to the countertop 1."}
+{"id": "pick_cool_then_place_in_recep-Tomato-None-Microwave-13/trial_T20190910_173916_331859#1", "delta_pred": "", "delta_gold": "You pick up the tomato 2 from the countertop 1."}
+{"id": "pick_cool_then_place_in_recep-Tomato-None-Microwave-13/trial_T20190910_173916_331859#2", "delta_pred": "", "delta_gold": "You move from the countertop 1 to the fridge 1."}
+{"id": "pick_cool_then_place_in_recep-Tomato-None-Microwave-13/trial_T20190910_173916_331859#3", "delta_pred": "", "delta_gold": "The tomato 2 is now cold."}
+{"id": "pick_cool_then_place_in_recep-Tomato-None-Microwave-13/trial_T20190910_173916_331859#4", "delta_pred": "", "delta_gold": "You move from the fridge 1 to the microwave 1."}
+{"id": "pick_cool_then_place_in_recep-Tomato-None-Microwave-13/trial_T20190910_173916_331859#5", "delta_pred": "", "delta_gold": "You put the tomato 2 in the microwave 1. The microwave 1 is now open."}
+{"id": "pick_cool_then_place_in_recep-Tomato-None-Microwave-18/trial_T20190909_012524_159092#0", "delta_pred": "", "delta_gold": "You move to the countertop 2."}
+{"id": "pick_cool_then_place_in_recep-Tomato-None-Microwave-18/trial_T20190909_012524_159092#1", "delta_pred": "", "delta_gold": "You pick up the tomato 1 from the countertop 2."}
+{"id": "pick_cool_then_place_in_recep-Tomato-None-Microwave-18/trial_T20190909_012524_159092#2", "delta_pred": "", "delta_gold": "You move from the countertop 2 to the fridge 1."}
+{"id": "pick_cool_then_place_in_recep-Tomato-None-Microwave-18/trial_T20190909_012524_159092#3", "delta_pred": "", "delta_gold": "The tomato 1 is now cold."}
+{"id": "pick_cool_then_place_in_recep-Tomato-None-Microwave-18/trial_T20190909_012524_159092#4", "delta_pred": "", "delta_gold": "You move from the fridge 1 to the microwave 1."}
+{"id": "pick_cool_then_place_in_recep-Tomato-None-Microwave-18/trial_T20190909_012524_159092#5", "delta_pred": "", "delta_gold": "You put the tomato 1 in the microwave 1. The microwave 1 is now open."}
+{"id": "pick_cool_then_place_in_recep-WineBottle-None-DiningTable-17/trial_T20190908_024426_412044#0", "delta_pred": "", "delta_gold": "You move to the diningtable 1."}
+{"id": "pick_cool_then_place_in_recep-WineBottle-None-DiningTable-17/trial_T20190908_024426_412044#1", "delta_pred": "", "delta_gold": "You pick up the winebottle 1 from the diningtable 1."}
+{"id": "pick_cool_then_place_in_recep-WineBottle-None-DiningTable-17/trial_T20190908_024426_412044#2", "delta_pred": "", "delta_gold": "You move from the diningtable 1 to the fridge 1."}
+{"id": "pick_cool_then_place_in_recep-WineBottle-None-DiningTable-17/trial_T20190908_024426_412044#3", "delta_pred": "", "delta_gold": "The winebottle 1 is now cold."}
+{"id": "pick_cool_then_place_in_recep-WineBottle-None-DiningTable-17/trial_T20190908_024426_412044#4", "delta_pred": "", "delta_gold": "You move from the fridge 1 to the diningtable 2."}
+{"id": "pick_cool_then_place_in_recep-WineBottle-None-DiningTable-17/trial_T20190908_024426_412044#5", "delta_pred": "", "delta_gold": "You put the winebottle 1 on the diningtable 2."}
+{"id": "pick_heat_then_place_in_recep-Apple-None-DiningTable-26/trial_T20190907_060234_011675#0", "delta_pred": "", "delta_gold": "You move to the diningtable 2."}
+{"id": "pick_heat_then_place_in_recep-Apple-None-DiningTable-26/trial_T20190907_060234_011675#1", "delta_pred": "", "delta_gold": "You pick up the apple 1 from the diningtable 2."}
+{"id": "pick_heat_then_place_in_recep-Apple-None-DiningTable-26/trial_T20190907_060234_011675#2", "delta_pred": "", "delta_gold": "You move from the diningtable 2 to the microwave 1."}
+{"id": "pick_heat_then_place_in_recep-Apple-None-DiningTable-26/trial_T20190907_060234_011675#3", "delta_pred": "", "delta_gold": "The apple 1 is now hot."}
+{"id": "pick_heat_then_place_in_recep-Apple-None-DiningTable-26/trial_T20190907_060234_011675#4", "delta_pred": "", "delta_gold": "You move from the microwave 1 to the diningtable 2."}
+{"id": "pick_heat_then_place_in_recep-Apple-None-DiningTable-26/trial_T20190907_060234_011675#5", "delta_pred": "", "delta_gold": "You put the apple 1 on the diningtable 2."}
+{"id": "pick_heat_then_place_in_recep-Cup-None-Cabinet-22/trial_T20190907_173251_960848#0", "delta_pred": "", "delta_gold": "You move to the sinkbasin 1."}
+{"id": "pick_heat_then_place_in_recep-Cup-None-Cabinet-22/trial_T20190907_173251_960848#1", "delta_pred": "", "delta_gold": "You pick up the cup 4 from the sinkbasin 1."}
+{"id": "pick_heat_then_place_in_recep-Cup-None-Cabinet-22/trial_T20190907_173251_960848#2", "delta_pred": "", "delta_gold": "You move from the sinkbasin 1 to the microwave 1."}
+{"id": "pick_heat_then_place_in_recep-Cup-None-Cabinet-22/trial_T20190907_173251_960848#3", "delta_pred": "", "delta_gold": "The cup 4 is now hot."}
+{"id": "pick_heat_then_place_in_recep-Cup-None-Cabinet-22/trial_T20190907_173251_960848#4", "delta_pred": "", "delta_gold": "You move from the microwave 1 to the cabinet 4."}
+{"id": "pick_heat_then_place_in_recep-Cup-None-Cabinet-22/trial_T20190907_173251_960848#5", "delta_pred": "", "delta_gold": "You put the cup 4 in the cabinet 4. The cabinet 4 is now open."}
+{"id": "pick_heat_then_place_in_recep-Egg-None-CounterTop-2/trial_T20190908_122951_021026#0", "delta_pred": "", "delta_gold": "You move to the countertop 2."}
+{"id": "pick_heat_then_place_in_recep-Egg-None-CounterTop-2/trial_T20190908_122951_021026#1", "delta_pred": "", "delta_gold": "You pick up the egg 2 from the countertop 2."}
+{"id": "pick_heat_then_place_in_recep-Egg-None-CounterTop-2/trial_T20190908_122951_021026#2", "delta_pred": "", "delta_gold": "You move from the countertop 2 to the microwave 1."}
+{"id": "pick_heat_then_place_in_recep-Egg-None-CounterTop-2/trial_T20190908_122951_021026#3", "delta_pred": "", "delta_gold": "The egg 2 is now hot."}
+{"id": "pick_heat_then_place_in_recep-Egg-None-CounterTop-2/trial_T20190908_122951_021026#4", "delta_pred": "", "delta_gold": "You move from the microwave 1 to the countertop 2."}
+{"id": "pick_heat_then_place_in_recep-Egg-None-CounterTop-2/trial_T20190908_122951_021026#5", "delta_pred": "", "delta_gold": "You put the egg 2 on the countertop 2."}
+{"id": "pick_heat_then_place_in_recep-Egg-None-Fridge-14/trial_T20190909_091314_636733#0", "delta_pred": "", "delta_gold": "You move to the fridge 1."}
+{"id": "pick_heat_then_place_in_recep-Egg-None-Fridge-14/trial_T20190909_091314_636733#1", "delta_pred": "", "delta_gold": "You pick up the egg 3 from the fridge 1. The fridge 1 is now open."}
+{"id": "pick_heat_then_place_in_recep-Egg-None-Fridge-14/trial_T20190909_091314_636733#2", "delta_pred": "", "delta_gold": "You move from the fridge 1 to the microwave 1."}
+{"id": "pick_heat_then_place_in_recep-Egg-None-Fridge-14/trial_T20190909_091314_636733#3", "delta_pred": "", "delta_gold": "The egg 3 is now hot. The egg 3 is no longer cold."}
+{"id": "pick_heat_then_place_in_recep-Egg-None-Fridge-14/trial_T20190909_091314_636733#4", "delta_pred": "", "delta_gold": "You move from the microwave 1 to the fridge 1."}
+{"id": "pick_heat_then_place_in_recep-Egg-None-Fridge-14/trial_T20190909_091314_636733#5", "delta_pred": "", "delta_gold": "You put the egg 3 in the fridge 1."}
+{"id": "pick_heat_then_place_in_recep-Mug-None-Cabinet-3/trial_T20190909_014639_335717#0", "delta_pred": "", "delta_gold": "You move to the coffeemachine 1."}
+{"id": "pick_heat_then_place_in_recep-Mug-None-Cabinet-3/trial_T20190909_014639_335717#1", "delta_pred": "", "delta_gold": "You pick up the mug 1 from the coffeemachine 1."}
+{"id": "pick_heat_then_place_in_recep-Mug-None-Cabinet-3/trial_T20190909_014639_335717#2", "delta_pred": "", "delta_gold": "You move from the coffeemachine 1 to the microwave 1."}
+{"id": "pick_heat_then_place_in_recep-Mug-None-Cabinet-3/trial_T20190909_014639_335717#3", "delta_pred": "", "delta_gold": "The mug 1 is now hot."}
+{"id": "pick_heat_then_place_in_recep-Mug-None-Cabinet-3/trial_T20190909_014639_335717#4", "delta_pred": "", "delta_gold": "You move from the microwave 1 to the cabinet 3."}
+{"id": "pick_heat_then_place_in_recep-Mug-None-Cabinet-3/trial_T20190909_014639_335717#5", "delta_pred": "", "delta_gold": "You put the mug 1 in the cabinet 3. The cabinet 3 is now open."}
+{"id": "pick_heat_then_place_in_recep-Mug-None-CoffeeMachine-1/trial_T20190907_222640_487432#0", "delta_pred": "", "delta_gold": "You move to the coffeemachine 1."}
+{"id": "pick_heat_then_place_in_recep-Mug-None-CoffeeMachine-1/trial_T20190907_222640_487432#1", "delta_pred": "", "delta_gold": "You pick up the mug 2 from the coffeemachine 1."}
+{"id": "pick_heat_then_place_in_recep-Mug-None-CoffeeMachine-1/trial_T20190907_222640_487432#2", "delta_pred": "", "delta_gold": "You move from the coffeemachine 1 to the microwave 1."}
+{"id": "pick_heat_then_place_in_recep-Mug-None-CoffeeMachine-1/trial_T20190907_222640_487432#3", "delta_pred": "", "delta_gold": "The mug 2 is now hot."}
+{"id": "pick_heat_then_place_in_recep-Mug-None-CoffeeMachine-1/trial_T20190907_222640_487432#4", "delta_pred": "", "delta_gold": "You move from the microwave 1 to the coffeemachine 1."}
+{"id": "pick_heat_then_place_in_recep-Mug-None-CoffeeMachine-1/trial_T20190907_222640_487432#5", "delta_pred": "", "delta_gold": "You put the mug 2 on the coffeemachine 1."}
+{"id": "pick_heat_then_place_in_recep-Mug-None-SideTable-21/trial_T20190909_090729_088825#0", "delta_pred": "", "delta_gold": "You move to the coffeemachine 1."}
+{"id": "pick_heat_then_place_in_recep-Mug-None-SideTable-21/trial_T20190909_090729_088825#1", "delta_pred": "", "delta_gold": "You pick up the mug 1 from the coffeemachine 1."}
+{"id": "pick_heat_then_place_in_recep-Mug-None-SideTable-21/trial_T20190909_090729_088825#2", "delta_pred": "", "delta_gold": "You move from the coffeemachine 1 to the microwave 1."}
+{"id": "pick_heat_then_place_in_recep-Mug-None-SideTable-21/trial_T20190909_090729_088825#3", "delta_pred": "", "delta_gold": "The mug 1 is now hot."}
+{"id": "pick_heat_then_place_in_recep-Mug-None-SideTable-21/trial_T20190909_090729_088825#4", "delta_pred": "", "delta_gold": "You move from the microwave 1 to the sidetable 1."}
+{"id": "pick_heat_then_place_in_recep-Mug-None-SideTable-21/trial_T20190909_090729_088825#5", "delta_pred": "", "delta_gold": "You put the mug 1 on the sidetable 1."}
+{"id": "pick_heat_then_place_in_recep-Plate-None-Cabinet-1/trial_T20190908_070946_578973#0", "delta_pred": "", "delta_gold": "You move to the countertop 3."}
+{"id": "pick_heat_then_place_in_recep-Plate-None-Cabinet-1/trial_T20190908_070946_578973#1", "delta_pred": "", "delta_gold": "You pick up the plate 3 from the countertop 3."}
+{"id": "pick_heat_then_place_in_recep-Plate-None-Cabinet-1/trial_T20190908_070946_578973#2", "delta_pred": "", "delta_gold": "You move from the countertop 3 to the microwave 1."}
+{"id": "pick_heat_then_place_in_recep-Plate-None-Cabinet-1/trial_T20190908_070946_578973#3", "delta_pred": "", "delta_gold": "The plate 3 is now hot."}
+{"id": "pick_heat_then_place_in_recep-Plate-None-Cabinet-1/trial_T20190908_070946_578973#4", "delta_pred": "", "delta_gold": "You move from the microwave 1 to the cabinet 9."}
+{"id": "pick_heat_then_place_in_recep-Plate-None-Cabinet-1/trial_T20190908_070946_578973#5", "delta_pred": "", "delta_gold": "You put the plate 3 in the cabinet 9. The cabinet 9 is now open."}
+{"id": "pick_heat_then_place_in_recep-Plate-None-DiningTable-28/trial_T20190908_001247_096796#0", "delta_pred": "", "delta_gold": "You move to the countertop 1."}
+{"id": "pick_heat_then_place_in_recep-Plate-None-DiningTable-28/trial_T20190908_001247_096796#1", "delta_pred": "", "delta_gold": "You pick up the plate 2 from the countertop 1."}
+{"id": "pick_heat_then_place_in_recep-Plate-None-DiningTable-28/trial_T20190908_001247_096796#2", "delta_pred": "", "delta_gold": "You move from the countertop 1 to the microwave 1."}
+{"id": "pick_heat_then_place_in_recep-Plate-None-DiningTable-28/trial_T20190908_001247_096796#3", "delta_pred": "", "delta_gold": "The plate 2 is now hot."}
+{"id": "pick_heat_then_place_in_recep-Plate-None-DiningTable-28/trial_T20190908_001247_096796#4", "delta_pred": "", "delta_gold": "You move from the microwave 1 to the diningtable 1."}
+{"id": "pick_heat_then_place_in_recep-Plate-None-DiningTable-28/trial_T20190908_001247_096796#5", "delta_pred": "", "delta_gold": "You put the plate 2 on the diningtable 1."}
+{"id": "pick_heat_then_place_in_recep-Potato-None-Fridge-11/trial_T20190909_011341_436523#0", "delta_pred": "", "delta_gold": "You move to the countertop 3."}
+{"id": "pick_heat_then_place_in_recep-Potato-None-Fridge-11/trial_T20190909_011341_436523#1", "delta_pred": "", "delta_gold": "You pick up the potato 1 from the countertop 3."}
+{"id": "pick_heat_then_place_in_recep-Potato-None-Fridge-11/trial_T20190909_011341_436523#2", "delta_pred": "", "delta_gold": "You move from the countertop 3 to the microwave 1."}
+{"id": "pick_heat_then_place_in_recep-Potato-None-Fridge-11/trial_T20190909_011341_436523#3", "delta_pred": "", "delta_gold": "The potato 1 is now hot."}
+{"id": "pick_heat_then_place_in_recep-Potato-None-Fridge-11/trial_T20190909_011341_436523#4", "delta_pred": "", "delta_gold": "You move from the microwave 1 to the fridge 1."}
+{"id": "pick_heat_then_place_in_recep-Potato-None-Fridge-11/trial_T20190909_011341_436523#5", "delta_pred": "", "delta_gold": "You put the potato 1 in the fridge 1. The fridge 1 is now open."}
+{"id": "pick_heat_then_place_in_recep-Potato-None-Fridge-12/trial_T20190908_014451_271080#0", "delta_pred": "", "delta_gold": "You move to the countertop 1."}
+{"id": "pick_heat_then_place_in_recep-Potato-None-Fridge-12/trial_T20190908_014451_271080#1", "delta_pred": "", "delta_gold": "You pick up the potato 1 from the countertop 1."}
+{"id": "pick_heat_then_place_in_recep-Potato-None-Fridge-12/trial_T20190908_014451_271080#2", "delta_pred": "", "delta_gold": "You move from the countertop 1 to the microwave 1."}
+{"id": "pick_heat_then_place_in_recep-Potato-None-Fridge-12/trial_T20190908_014451_271080#3", "delta_pred": "", "delta_gold": "The potato 1 is now hot."}
+{"id": "pick_heat_then_place_in_recep-Potato-None-Fridge-12/trial_T20190908_014451_271080#4", "delta_pred": "", "delta_gold": "You move from the microwave 1 to the fridge 1."}
+{"id": "pick_heat_then_place_in_recep-Potato-None-Fridge-12/trial_T20190908_014451_271080#5", "delta_pred": "", "delta_gold": "You put the potato 1 in the fridge 1. The fridge 1 is now open."}
+{"id": "pick_two_obj_and_place-AlarmClock-None-Dresser-305/trial_T20190907_165826_194855#0", "delta_pred": "", "delta_gold": "You move to the desk 1."}
+{"id": "pick_two_obj_and_place-AlarmClock-None-Dresser-305/trial_T20190907_165826_194855#1", "delta_pred": "", "delta_gold": "You pick up the alarmclock 2 from the desk 1."}
+{"id": "pick_two_obj_and_place-AlarmClock-None-Dresser-305/trial_T20190907_165826_194855#2", "delta_pred": "", "delta_gold": "You move from the desk 1 to the dresser 1."}
+{"id": "pick_two_obj_and_place-AlarmClock-None-Dresser-305/trial_T20190907_165826_194855#3", "delta_pred": "", "delta_gold": "You put the alarmclock 2 on the dresser 1."}
+{"id": "pick_two_obj_and_place-AlarmClock-None-Dresser-305/trial_T20190907_165826_194855#4", "delta_pred": "", "delta_gold": "You move from the dresser 1 to the desk 1."}
+{"id": "pick_two_obj_and_place-AlarmClock-None-Dresser-305/trial_T20190907_165826_194855#5", "delta_pred": "", "delta_gold": "You pick up the alarmclock 3 from the desk 1."}
+{"id": "pick_two_obj_and_place-AlarmClock-None-Dresser-305/trial_T20190907_165826_194855#6", "delta_pred": "", "delta_gold": "You move from the desk 1 to the dresser 1."}
+{"id": "pick_two_obj_and_place-AlarmClock-None-Dresser-305/trial_T20190907_165826_194855#7", "delta_pred": "", "delta_gold": "You put the alarmclock 3 on the dresser 1."}
+{"id": "pick_two_obj_and_place-Book-None-Desk-302/trial_T20190906_181233_363875#0", "delta_pred": "", "delta_gold": "You move to the sidetable 1."}
+{"id": "pick_two_obj_and_place-Book-None-Desk-302/trial_T20190906_181233_363875#1", "delta_pred": "", "delta_gold": "You pick up the book 3 from the sidetable 1."}
+{"id": "pick_two_obj_and_place-Book-None-Desk-302/trial_T20190906_181233_363875#2", "delta_pred": "", "delta_gold": "You move from the sidetable 1 to the desk 1."}
+{"id": "pick_two_obj_and_place-Book-None-Desk-302/trial_T20190906_181233_363875#3", "delta_pred": "", "delta_gold": "You put the book 3 on the desk 1."}
+{"id": "pick_two_obj_and_place-Book-None-Desk-302/trial_T20190906_181233_363875#4", "delta_pred": "", "delta_gold": "You move from the desk 1 to the bed 1."}
+{"id": "pick_two_obj_and_place-Book-None-Desk-302/trial_T20190906_181233_363875#5", "delta_pred": "", "delta_gold": "You pick up the book 2 from the bed 1."}
+{"id": "pick_two_obj_and_place-Book-None-Desk-302/trial_T20190906_181233_363875#6", "delta_pred": "", "delta_gold": "You move from the bed 1 to the desk 1."}
+{"id": "pick_two_obj_and_place-Book-None-Desk-302/trial_T20190906_181233_363875#7", "delta_pred": "", "delta_gold": "You put the book 2 on the desk 1."}
+{"id": "pick_two_obj_and_place-Book-None-Desk-313/trial_T20190908_125930_920681#0", "delta_pred": "", "delta_gold": "You move to the bed 1."}
+{"id": "pick_two_obj_and_place-Book-None-Desk-313/trial_T20190908_125930_920681#1", "delta_pred": "", "delta_gold": "You pick up the book 2 from the bed 1."}
+{"id": "pick_two_obj_and_place-Book-None-Desk-313/trial_T20190908_125930_920681#2", "delta_pred": "", "delta_gold": "You move from the bed 1 to the desk 1."}
+{"id": "pick_two_obj_and_place-Book-None-Desk-313/trial_T20190908_125930_920681#3", "delta_pred": "", "delta_gold": "You put the book 2 on the desk 1."}
+{"id": "pick_two_obj_and_place-Book-None-Desk-313/trial_T20190908_125930_920681#4", "delta_pred": "", "delta_gold": "You move from the desk 1 to the bed 1."}
+{"id": "pick_two_obj_and_place-Book-None-Desk-313/trial_T20190908_125930_920681#5", "delta_pred": "", "delta_gold": "You pick up the book 1 from the bed 1."}
+{"id": "pick_two_obj_and_place-Book-None-Desk-313/trial_T20190908_125930_920681#6", "delta_pred": "", "delta_gold": "You move from the bed 1 to the desk 1."}
+{"id": "pick_two_obj_and_place-Book-None-Desk-313/trial_T20190908_125930_920681#7", "delta_pred": "", "delta_gold": "You put the book 1 on the desk 1."}
+{"id": "pick_two_obj_and_place-Box-None-CoffeeTable-213/trial_T20190906_200927_069627#0", "delta_pred": "", "delta_gold": "You move to the sofa 1."}
+{"id": "pick_two_obj_and_place-Box-None-CoffeeTable-213/trial_T20190906_200927_069627#1", "delta_pred": "", "delta_gold": "You pick up the box 3 from the sofa 1."}
+{"id": "pick_two_obj_and_place-Box-None-CoffeeTable-213/trial_T20190906_200927_069627#2", "delta_pred": "", "delta_gold": "You move from the sofa 1 to the coffeetable 1."}
+{"id": "pick_two_obj_and_place-Box-None-CoffeeTable-213/trial_T20190906_200927_069627#3", "delta_pred": "", "delta_gold": "You put the box 3 on the coffeetable 1."}
+{"id": "pick_two_obj_and_place-Box-None-CoffeeTable-213/trial_T20190906_200927_069627#4", "delta_pred": "", "delta_gold": "You move from the coffeetable 1 to the dresser 1."}
+{"id": "pick_two_obj_and_place-Box-None-CoffeeTable-213/trial_T20190906_200927_069627#5", "delta_pred": "", "delta_gold": "You pick up the box 2 from the dresser 1."}
+{"id": "pick_two_obj_and_place-Box-None-CoffeeTable-213/trial_T20190906_200927_069627#6", "delta_pred": "", "delta_gold": "You move from the dresser 1 to the coffeetable 1."}
+{"id": "pick_two_obj_and_place-Box-None-CoffeeTable-213/trial_T20190906_200927_069627#7", "delta_pred": "", "delta_gold": "You put the box 2 on the coffeetable 1."}
+{"id": "pick_heat_then_place_in_recep-Tomato-None-DiningTable-16/trial_T20190907_201243_698086#0", "delta_pred": "", "delta_gold": "You move to the diningtable 1."}
+{"id": "pick_heat_then_place_in_recep-Tomato-None-DiningTable-16/trial_T20190907_201243_698086#1", "delta_pred": "", "delta_gold": "You pick up the tomato 1 from the diningtable 1."}
+{"id": "pick_heat_then_place_in_recep-Tomato-None-DiningTable-16/trial_T20190907_201243_698086#2", "delta_pred": "", "delta_gold": "You move from the diningtable 1 to the microwave 1."}
+{"id": "pick_heat_then_place_in_recep-Tomato-None-DiningTable-16/trial_T20190907_201243_698086#3", "delta_pred": "", "delta_gold": "The tomato 1 is now hot."}
+{"id": "pick_heat_then_place_in_recep-Tomato-None-DiningTable-16/trial_T20190907_201243_698086#4", "delta_pred": "", "delta_gold": "You move from the microwave 1 to the diningtable 1."}
+{"id": "pick_heat_then_place_in_recep-Tomato-None-DiningTable-16/trial_T20190907_201243_698086#5", "delta_pred": "", "delta_gold": "You put the tomato 1 on the diningtable 1."}
+{"id": "pick_heat_then_place_in_recep-Tomato-None-Fridge-15/trial_T20190909_020200_054379#0", "delta_pred": "", "delta_gold": "You move to the fridge 1."}
+{"id": "pick_heat_then_place_in_recep-Tomato-None-Fridge-15/trial_T20190909_020200_054379#1", "delta_pred": "", "delta_gold": "You pick up the tomato 2 from the fridge 1. The fridge 1 is now open."}
+{"id": "pick_heat_then_place_in_recep-Tomato-None-Fridge-15/trial_T20190909_020200_054379#2", "delta_pred": "", "delta_gold": "You move from the fridge 1 to the microwave 1."}
+{"id": "pick_heat_then_place_in_recep-Tomato-None-Fridge-15/trial_T20190909_020200_054379#3", "delta_pred": "", "delta_gold": "The tomato 2 is now hot. The tomato 2 is no longer cold."}
+{"id": "pick_heat_then_place_in_recep-Tomato-None-Fridge-15/trial_T20190909_020200_054379#4", "delta_pred": "", "delta_gold": "You move from the microwave 1 to the fridge 1."}
+{"id": "pick_heat_then_place_in_recep-Tomato-None-Fridge-15/trial_T20190909_020200_054379#5", "delta_pred": "", "delta_gold": "You put the tomato 2 in the fridge 1."}
+{"id": "pick_heat_then_place_in_recep-Tomato-None-Fridge-23/trial_T20190909_082320_103350#0", "delta_pred": "", "delta_gold": "You move to the fridge 1."}
+{"id": "pick_heat_then_place_in_recep-Tomato-None-Fridge-23/trial_T20190909_082320_103350#1", "delta_pred": "", "delta_gold": "You pick up the tomato 4 from the fridge 1. The fridge 1 is now open."}
+{"id": "pick_heat_then_place_in_recep-Tomato-None-Fridge-23/trial_T20190909_082320_103350#2", "delta_pred": "", "delta_gold": "You move from the fridge 1 to the microwave 1."}
+{"id": "pick_heat_then_place_in_recep-Tomato-None-Fridge-23/trial_T20190909_082320_103350#3", "delta_pred": "", "delta_gold": "The tomato 4 is now hot. The tomato 4 is no longer cold."}
+{"id": "pick_heat_then_place_in_recep-Tomato-None-Fridge-23/trial_T20190909_082320_103350#4", "delta_pred": "", "delta_gold": "You move from the microwave 1 to the fridge 1."}
+{"id": "pick_heat_then_place_in_recep-Tomato-None-Fridge-23/trial_T20190909_082320_103350#5", "delta_pred": "", "delta_gold": "You put the tomato 4 in the fridge 1."}
+{"id": "pick_heat_then_place_in_recep-Tomato-None-Fridge-24/trial_T20190908_033721_967359#0", "delta_pred": "", "delta_gold": "You move to the diningtable 1."}
+{"id": "pick_heat_then_place_in_recep-Tomato-None-Fridge-24/trial_T20190908_033721_967359#1", "delta_pred": "", "delta_gold": "You pick up the tomato 1 from the diningtable 1."}
+{"id": "pick_heat_then_place_in_recep-Tomato-None-Fridge-24/trial_T20190908_033721_967359#2", "delta_pred": "", "delta_gold": "You move from the diningtable 1 to the microwave 1."}
+{"id": "pick_heat_then_place_in_recep-Tomato-None-Fridge-24/trial_T20190908_033721_967359#3", "delta_pred": "", "delta_gold": "The tomato 1 is now hot."}
+{"id": "pick_heat_then_place_in_recep-Tomato-None-Fridge-24/trial_T20190908_033721_967359#4", "delta_pred": "", "delta_gold": "You move from the microwave 1 to the fridge 1."}
+{"id": "pick_heat_then_place_in_recep-Tomato-None-Fridge-24/trial_T20190908_033721_967359#5", "delta_pred": "", "delta_gold": "You put the tomato 1 in the fridge 1. The fridge 1 is now open."}
+{"id": "pick_two_obj_and_place-CreditCard-None-Dresser-311/trial_T20190907_201917_045715#0", "delta_pred": "", "delta_gold": "You move to the sidetable 1."}
+{"id": "pick_two_obj_and_place-CreditCard-None-Dresser-311/trial_T20190907_201917_045715#1", "delta_pred": "", "delta_gold": "You pick up the creditcard 2 from the sidetable 1."}
+{"id": "pick_two_obj_and_place-CreditCard-None-Dresser-311/trial_T20190907_201917_045715#2", "delta_pred": "", "delta_gold": "You move from the sidetable 1 to the dresser 1."}
+{"id": "pick_two_obj_and_place-CreditCard-None-Dresser-311/trial_T20190907_201917_045715#3", "delta_pred": "", "delta_gold": "You put the creditcard 2 on the dresser 1."}
+{"id": "pick_two_obj_and_place-CreditCard-None-Dresser-311/trial_T20190907_201917_045715#4", "delta_pred": "", "delta_gold": "You move from the dresser 1 to the sidetable 1."}
+{"id": "pick_two_obj_and_place-CreditCard-None-Dresser-311/trial_T20190907_201917_045715#5", "delta_pred": "", "delta_gold": "You pick up the creditcard 1 from the sidetable 1."}
+{"id": "pick_two_obj_and_place-CreditCard-None-Dresser-311/trial_T20190907_201917_045715#6", "delta_pred": "", "delta_gold": "You move from the sidetable 1 to the dresser 1."}
+{"id": "pick_two_obj_and_place-CreditCard-None-Dresser-311/trial_T20190907_201917_045715#7", "delta_pred": "", "delta_gold": "You put the creditcard 1 on the dresser 1."}
+{"id": "pick_two_obj_and_place-CreditCard-None-Safe-323/trial_T20190907_001129_214240#0", "delta_pred": "", "delta_gold": "You move to the dresser 1."}
+{"id": "pick_two_obj_and_place-CreditCard-None-Safe-323/trial_T20190907_001129_214240#1", "delta_pred": "", "delta_gold": "You pick up the creditcard 1 from the dresser 1."}
+{"id": "pick_two_obj_and_place-CreditCard-None-Safe-323/trial_T20190907_001129_214240#2", "delta_pred": "", "delta_gold": "You move from the dresser 1 to the safe 1."}
+{"id": "pick_two_obj_and_place-CreditCard-None-Safe-323/trial_T20190907_001129_214240#3", "delta_pred": "", "delta_gold": "You put the creditcard 1 in the safe 1. The safe 1 is now open."}
+{"id": "pick_two_obj_and_place-CreditCard-None-Safe-323/trial_T20190907_001129_214240#4", "delta_pred": "", "delta_gold": "You move from the safe 1 to the desk 1."}
+{"id": "pick_two_obj_and_place-CreditCard-None-Safe-323/trial_T20190907_001129_214240#5", "delta_pred": "", "delta_gold": "You pick up the creditcard 3 from the desk 1."}
+{"id": "pick_two_obj_and_place-CreditCard-None-Safe-323/trial_T20190907_001129_214240#6", "delta_pred": "", "delta_gold": "You move from the desk 1 to the safe 1."}
+{"id": "pick_two_obj_and_place-CreditCard-None-Safe-323/trial_T20190907_001129_214240#7", "delta_pred": "", "delta_gold": "You put the creditcard 3 in the safe 1."}
+{"id": "pick_two_obj_and_place-Glassbottle-None-Shelf-1/trial_T20190907_122204_941737#0", "delta_pred": "", "delta_gold": "You move to the countertop 1."}
+{"id": "pick_two_obj_and_place-Glassbottle-None-Shelf-1/trial_T20190907_122204_941737#1", "delta_pred": "", "delta_gold": "You pick up the glassbottle 1 from the countertop 1."}
+{"id": "pick_two_obj_and_place-Glassbottle-None-Shelf-1/trial_T20190907_122204_941737#2", "delta_pred": "", "delta_gold": "You move from the countertop 1 to the shelf 2."}
+{"id": "pick_two_obj_and_place-Glassbottle-None-Shelf-1/trial_T20190907_122204_941737#3", "delta_pred": "", "delta_gold": "You put the glassbottle 1 on the shelf 2."}
+{"id": "pick_two_obj_and_place-Glassbottle-None-Shelf-1/trial_T20190907_122204_941737#4", "delta_pred": "", "delta_gold": "You move from the shelf 2 to the countertop 1."}
+{"id": "pick_two_obj_and_place-Glassbottle-None-Shelf-1/trial_T20190907_122204_941737#5", "delta_pred": "", "delta_gold": "You pick up the glassbottle 2 from the countertop 1."}
+{"id": "pick_two_obj_and_place-Glassbottle-None-Shelf-1/trial_T20190907_122204_941737#6", "delta_pred": "", "delta_gold": "You move from the countertop 1 to the shelf 2."}
+{"id": "pick_two_obj_and_place-Glassbottle-None-Shelf-1/trial_T20190907_122204_941737#7", "delta_pred": "", "delta_gold": "You put the glassbottle 2 on the shelf 2."}
+{"id": "pick_two_obj_and_place-Knife-None-Drawer-18/trial_T20190907_065232_689984#0", "delta_pred": "", "delta_gold": "You move to the diningtable 1."}
+{"id": "pick_two_obj_and_place-Knife-None-Drawer-18/trial_T20190907_065232_689984#1", "delta_pred": "", "delta_gold": "You pick up the knife 2 from the diningtable 1."}
+{"id": "pick_two_obj_and_place-Knife-None-Drawer-18/trial_T20190907_065232_689984#2", "delta_pred": "", "delta_gold": "You move from the diningtable 1 to the drawer 1."}
+{"id": "pick_two_obj_and_place-Knife-None-Drawer-18/trial_T20190907_065232_689984#3", "delta_pred": "", "delta_gold": "You put the knife 2 in the drawer 1. The drawer 1 is now open."}
+{"id": "pick_two_obj_and_place-Knife-None-Drawer-18/trial_T20190907_065232_689984#4", "delta_pred": "", "delta_gold": "You move from the drawer 1 to the diningtable 1."}
+{"id": "pick_two_obj_and_place-Knife-None-Drawer-18/trial_T20190907_065232_689984#5", "delta_pred": "", "delta_gold": "You pick up the knife 1 from the diningtable 1."}
+{"id": "pick_two_obj_and_place-Knife-None-Drawer-18/trial_T20190907_065232_689984#6", "delta_pred": "", "delta_gold": "You move from the diningtable 1 to the drawer 1."}
+{"id": "pick_two_obj_and_place-Knife-None-Drawer-18/trial_T20190907_065232_689984#7", "delta_pred": "", "delta_gold": "You put the knife 1 in the drawer 1."}
+{"id": "pick_two_obj_and_place-Newspaper-None-Drawer-224/trial_T20190911_101248_326533#0", "delta_pred": "", "delta_gold": "You move to the dresser 1."}
+{"id": "pick_two_obj_and_place-Newspaper-None-Drawer-224/trial_T20190911_101248_326533#1", "delta_pred": "", "delta_gold": "You pick up the newspaper 2 from the dresser 1."}
+{"id": "pick_two_obj_and_place-Newspaper-None-Drawer-224/trial_T20190911_101248_326533#2", "delta_pred": "", "delta_gold": "You move from the dresser 1 to the drawer 20."}
+{"id": "pick_two_obj_and_place-Newspaper-None-Drawer-224/trial_T20190911_101248_326533#3", "delta_pred": "", "delta_gold": "You put the newspaper 2 in the drawer 20. The drawer 20 is now open."}
+{"id": "pick_two_obj_and_place-Newspaper-None-Drawer-224/trial_T20190911_101248_326533#4", "delta_pred": "", "delta_gold": "You move from the drawer 20 to the sofa 1."}
+{"id": "pick_two_obj_and_place-Newspaper-None-Drawer-224/trial_T20190911_101248_326533#5", "delta_pred": "", "delta_gold": "You pick up the newspaper 1 from the sofa 1."}
+{"id": "pick_two_obj_and_place-Newspaper-None-Drawer-224/trial_T20190911_101248_326533#6", "delta_pred": "", "delta_gold": "You move from the sofa 1 to the drawer 20."}
+{"id": "pick_two_obj_and_place-Newspaper-None-Drawer-224/trial_T20190911_101248_326533#7", "delta_pred": "", "delta_gold": "You put the newspaper 1 in the drawer 20."}
+{"id": "pick_two_obj_and_place-Pan-None-CounterTop-14/trial_T20190907_012519_974044#0", "delta_pred": "", "delta_gold": "You move to the stoveburner 4."}
+{"id": "pick_two_obj_and_place-Pan-None-CounterTop-14/trial_T20190907_012519_974044#1", "delta_pred": "", "delta_gold": "You pick up the pan 2 from the stoveburner 4."}
+{"id": "pick_two_obj_and_place-Pan-None-CounterTop-14/trial_T20190907_012519_974044#2", "delta_pred": "", "delta_gold": "You move from the stoveburner 4 to the countertop 1."}
+{"id": "pick_two_obj_and_place-Pan-None-CounterTop-14/trial_T20190907_012519_974044#3", "delta_pred": "", "delta_gold": "You put the pan 2 on the countertop 1."}
+{"id": "pick_two_obj_and_place-Pan-None-CounterTop-14/trial_T20190907_012519_974044#4", "delta_pred": "", "delta_gold": "You move from the countertop 1 to the stoveburner 2."}
+{"id": "pick_two_obj_and_place-Pan-None-CounterTop-14/trial_T20190907_012519_974044#5", "delta_pred": "", "delta_gold": "You pick up the pan 1 from the stoveburner 2."}
+{"id": "pick_two_obj_and_place-Pan-None-CounterTop-14/trial_T20190907_012519_974044#6", "delta_pred": "", "delta_gold": "You move from the stoveburner 2 to the countertop 1."}
+{"id": "pick_two_obj_and_place-Pan-None-CounterTop-14/trial_T20190907_012519_974044#7", "delta_pred": "", "delta_gold": "You put the pan 1 on the countertop 1."}
+{"id": "pick_two_obj_and_place-RemoteControl-None-Ottoman-203/trial_T20190906_182952_858723#0", "delta_pred": "", "delta_gold": "You move to the sofa 1."}
+{"id": "pick_two_obj_and_place-RemoteControl-None-Ottoman-203/trial_T20190906_182952_858723#1", "delta_pred": "", "delta_gold": "You pick up the remotecontrol 2 from the sofa 1."}
+{"id": "pick_two_obj_and_place-RemoteControl-None-Ottoman-203/trial_T20190906_182952_858723#2", "delta_pred": "", "delta_gold": "You move from the sofa 1 to the ottoman 1."}
+{"id": "pick_two_obj_and_place-RemoteControl-None-Ottoman-203/trial_T20190906_182952_858723#3", "delta_pred": "", "delta_gold": "You put the remotecontrol 2 on the ottoman 1."}
+{"id": "pick_two_obj_and_place-RemoteControl-None-Ottoman-203/trial_T20190906_182952_858723#4", "delta_pred": "", "delta_gold": "You move from the ottoman 1 to the coffeetable 1."}
+{"id": "pick_two_obj_and_place-RemoteControl-None-Ottoman-203/trial_T20190906_182952_858723#5", "delta_pred": "", "delta_gold": "You pick up the remotecontrol 1 from the coffeetable 1."}
+{"id": "pick_two_obj_and_place-RemoteControl-None-Ottoman-203/trial_T20190906_182952_858723#6", "delta_pred": "", "delta_gold": "You move from the coffeetable 1 to the ottoman 1."}
+{"id": "pick_two_obj_and_place-RemoteControl-None-Ottoman-203/trial_T20190906_182952_858723#7", "delta_pred": "", "delta_gold": "You put the remotecontrol 1 on the ottoman 1."}
+{"id": "pick_two_obj_and_place-SoapBar-None-GarbageCan-418/trial_T20190909_055538_380023#0", "delta_pred": "", "delta_gold": "You move to the sinkbasin 1."}
+{"id": "pick_two_obj_and_place-SoapBar-None-GarbageCan-418/trial_T20190909_055538_380023#1", "delta_pred": "", "delta_gold": "You pick up the soapbar 2 from the sinkbasin 1."}
+{"id": "pick_two_obj_and_place-SoapBar-None-GarbageCan-418/trial_T20190909_055538_380023#2", "delta_pred": "", "delta_gold": "You move from the sinkbasin 1 to the garbagecan 1."}
+{"id": "pick_two_obj_and_place-SoapBar-None-GarbageCan-418/trial_T20190909_055538_380023#3", "delta_pred": "", "delta_gold": "You put the soapbar 2 in the garbagecan 1."}
+{"id": "pick_two_obj_and_place-SoapBar-None-GarbageCan-418/trial_T20190909_055538_380023#4", "delta_pred": "", "delta_gold": "You move from the garbagecan 1 to the sinkbasin 1."}
+{"id": "pick_two_obj_and_place-SoapBar-None-GarbageCan-418/trial_T20190909_055538_380023#5", "delta_pred": "", "delta_gold": "You pick up the soapbar 3 from the sinkbasin 1."}
+{"id": "pick_two_obj_and_place-SoapBar-None-GarbageCan-418/trial_T20190909_055538_380023#6", "delta_pred": "", "delta_gold": "You move from the sinkbasin 1 to the garbagecan 1."}
+{"id": "pick_two_obj_and_place-SoapBar-None-GarbageCan-418/trial_T20190909_055538_380023#7", "delta_pred": "", "delta_gold": "You put the soapbar 3 in the garbagecan 1."}
+{"id": "pick_two_obj_and_place-SoapBar-None-GarbageCan-418/trial_T20190909_055649_717880#0", "delta_pred": "", "delta_gold": "You move to the countertop 1."}
+{"id": "pick_two_obj_and_place-SoapBar-None-GarbageCan-418/trial_T20190909_055649_717880#1", "delta_pred": "", "delta_gold": "You pick up the soapbar 2 from the countertop 1."}
+{"id": "pick_two_obj_and_place-SoapBar-None-GarbageCan-418/trial_T20190909_055649_717880#2", "delta_pred": "", "delta_gold": "You move from the countertop 1 to the garbagecan 1."}
+{"id": "pick_two_obj_and_place-SoapBar-None-GarbageCan-418/trial_T20190909_055649_717880#3", "delta_pred": "", "delta_gold": "You put the soapbar 2 in the garbagecan 1."}
+{"id": "pick_two_obj_and_place-SoapBar-None-GarbageCan-418/trial_T20190909_055649_717880#4", "delta_pred": "", "delta_gold": "You move from the garbagecan 1 to the sinkbasin 1."}
+{"id": "pick_two_obj_and_place-SoapBar-None-GarbageCan-418/trial_T20190909_055649_717880#5", "delta_pred": "", "delta_gold": "You pick up the soapbar 1 from the sinkbasin 1."}
+{"id": "pick_two_obj_and_place-SoapBar-None-GarbageCan-418/trial_T20190909_055649_717880#6", "delta_pred": "", "delta_gold": "You move from the sinkbasin 1 to the garbagecan 1."}
+{"id": "pick_two_obj_and_place-SoapBar-None-GarbageCan-418/trial_T20190909_055649_717880#7", "delta_pred": "", "delta_gold": "You put the soapbar 1 in the garbagecan 1."}
+{"id": "pick_two_obj_and_place-Spatula-None-Drawer-13/trial_T20190908_183331_203888#0", "delta_pred": "", "delta_gold": "You move to the countertop 1."}
+{"id": "pick_two_obj_and_place-Spatula-None-Drawer-13/trial_T20190908_183331_203888#1", "delta_pred": "", "delta_gold": "You pick up the spatula 1 from the countertop 1."}
+{"id": "pick_two_obj_and_place-Spatula-None-Drawer-13/trial_T20190908_183331_203888#2", "delta_pred": "", "delta_gold": "You move from the countertop 1 to the drawer 8."}
+{"id": "pick_two_obj_and_place-Spatula-None-Drawer-13/trial_T20190908_183331_203888#3", "delta_pred": "", "delta_gold": "You put the spatula 1 in the drawer 8. The drawer 8 is now open."}
+{"id": "pick_two_obj_and_place-Spatula-None-Drawer-13/trial_T20190908_183331_203888#4", "delta_pred": "", "delta_gold": "You move from the drawer 8 to the countertop 2."}
+{"id": "pick_two_obj_and_place-Spatula-None-Drawer-13/trial_T20190908_183331_203888#5", "delta_pred": "", "delta_gold": "You pick up the spatula 2 from the countertop 2."}
+{"id": "pick_two_obj_and_place-Spatula-None-Drawer-13/trial_T20190908_183331_203888#6", "delta_pred": "", "delta_gold": "You move from the countertop 2 to the drawer 8."}
+{"id": "pick_two_obj_and_place-Spatula-None-Drawer-13/trial_T20190908_183331_203888#7", "delta_pred": "", "delta_gold": "You put the spatula 2 in the drawer 8."}
+{"id": "pick_two_obj_and_place-SprayBottle-None-Cabinet-407/trial_T20190907_144556_144188#0", "delta_pred": "", "delta_gold": "You move to the countertop 1."}
+{"id": "pick_two_obj_and_place-SprayBottle-None-Cabinet-407/trial_T20190907_144556_144188#1", "delta_pred": "", "delta_gold": "You pick up the spraybottle 1 from the countertop 1."}
+{"id": "pick_two_obj_and_place-SprayBottle-None-Cabinet-407/trial_T20190907_144556_144188#2", "delta_pred": "", "delta_gold": "You move from the countertop 1 to the cabinet 2."}
+{"id": "pick_two_obj_and_place-SprayBottle-None-Cabinet-407/trial_T20190907_144556_144188#3", "delta_pred": "", "delta_gold": "You put the spraybottle 1 in the cabinet 2. The cabinet 2 is now open."}
+{"id": "pick_two_obj_and_place-SprayBottle-None-Cabinet-407/trial_T20190907_144556_144188#4", "delta_pred": "", "delta_gold": "You move from the cabinet 2 to the toilet 1."}
+{"id": "pick_two_obj_and_place-SprayBottle-None-Cabinet-407/trial_T20190907_144556_144188#5", "delta_pred": "", "delta_gold": "You pick up the spraybottle 2 from the toilet 1."}
+{"id": "pick_two_obj_and_place-SprayBottle-None-Cabinet-407/trial_T20190907_144556_144188#6", "delta_pred": "", "delta_gold": "You move from the toilet 1 to the cabinet 2."}
+{"id": "pick_two_obj_and_place-SprayBottle-None-Cabinet-407/trial_T20190907_144556_144188#7", "delta_pred": "", "delta_gold": "You put the spraybottle 2 in the cabinet 2."}
+{"id": "pick_two_obj_and_place-SprayBottle-None-GarbageCan-419/trial_T20190908_164236_518264#0", "delta_pred": "", "delta_gold": "You move to the sidetable 1."}
+{"id": "pick_two_obj_and_place-SprayBottle-None-GarbageCan-419/trial_T20190908_164236_518264#1", "delta_pred": "", "delta_gold": "You pick up the spraybottle 2 from the sidetable 1."}
+{"id": "pick_two_obj_and_place-SprayBottle-None-GarbageCan-419/trial_T20190908_164236_518264#2", "delta_pred": "", "delta_gold": "You move from the sidetable 1 to the garbagecan 1."}
+{"id": "pick_two_obj_and_place-SprayBottle-None-GarbageCan-419/trial_T20190908_164236_518264#3", "delta_pred": "", "delta_gold": "You put the spraybottle 2 in the garbagecan 1."}
+{"id": "pick_two_obj_and_place-SprayBottle-None-GarbageCan-419/trial_T20190908_164236_518264#4", "delta_pred": "", "delta_gold": "You move from the garbagecan 1 to the sidetable 1."}
+{"id": "pick_two_obj_and_place-SprayBottle-None-GarbageCan-419/trial_T20190908_164236_518264#5", "delta_pred": "", "delta_gold": "You pick up the spraybottle 1 from the sidetable 1."}
+{"id": "pick_two_obj_and_place-SprayBottle-None-GarbageCan-419/trial_T20190908_164236_518264#6", "delta_pred": "", "delta_gold": "You move from the sidetable 1 to the garbagecan 1."}
+{"id": "pick_two_obj_and_place-SprayBottle-None-GarbageCan-419/trial_T20190908_164236_518264#7", "delta_pred": "", "delta_gold": "You put the spraybottle 1 in the garbagecan 1."}
+{"id": "pick_two_obj_and_place-SprayBottle-None-Toilet-402/trial_T20190910_222914_814642#0", "delta_pred": "", "delta_gold": "You move to the cabinet 3."}
+{"id": "pick_two_obj_and_place-SprayBottle-None-Toilet-402/trial_T20190910_222914_814642#1", "delta_pred": "", "delta_gold": "You pick up the spraybottle 2 from the cabinet 3. The cabinet 3 is now open."}
+{"id": "pick_two_obj_and_place-SprayBottle-None-Toilet-402/trial_T20190910_222914_814642#2", "delta_pred": "", "delta_gold": "You move from the cabinet 3 to the toilet 1."}
+{"id": "pick_two_obj_and_place-SprayBottle-None-Toilet-402/trial_T20190910_222914_814642#3", "delta_pred": "", "delta_gold": "You put the spraybottle 2 on the toilet 1."}
+{"id": "pick_two_obj_and_place-SprayBottle-None-Toilet-402/trial_T20190910_222914_814642#4", "delta_pred": "", "delta_gold": "You move from the toilet 1 to the garbagecan 1."}
+{"id": "pick_two_obj_and_place-SprayBottle-None-Toilet-402/trial_T20190910_222914_814642#5", "delta_pred": "", "delta_gold": "You pick up the spraybottle 1 from the garbagecan 1."}
+{"id": "pick_two_obj_and_place-SprayBottle-None-Toilet-402/trial_T20190910_222914_814642#6", "delta_pred": "", "delta_gold": "You move from the garbagecan 1 to the toilet 1."}
+{"id": "pick_two_obj_and_place-SprayBottle-None-Toilet-402/trial_T20190910_222914_814642#7", "delta_pred": "", "delta_gold": "You put the spraybottle 1 on the toilet 1."}
+{"id": "pick_two_obj_and_place-SprayBottle-None-Toilet-429/trial_T20190907_033843_707544#0", "delta_pred": "", "delta_gold": "You move to the shelf 3."}
+{"id": "pick_two_obj_and_place-SprayBottle-None-Toilet-429/trial_T20190907_033843_707544#1", "delta_pred": "", "delta_gold": "You pick up the spraybottle 4 from the shelf 3."}
+{"id": "pick_two_obj_and_place-SprayBottle-None-Toilet-429/trial_T20190907_033843_707544#2", "delta_pred": "", "delta_gold": "You move from the shelf 3 to the toilet 1."}
+{"id": "pick_two_obj_and_place-SprayBottle-None-Toilet-429/trial_T20190907_033843_707544#3", "delta_pred": "", "delta_gold": "You put the spraybottle 4 on the toilet 1."}
+{"id": "pick_two_obj_and_place-SprayBottle-None-Toilet-429/trial_T20190907_033843_707544#4", "delta_pred": "", "delta_gold": "You move from the toilet 1 to the shelf 2."}
+{"id": "pick_two_obj_and_place-SprayBottle-None-Toilet-429/trial_T20190907_033843_707544#5", "delta_pred": "", "delta_gold": "You pick up the spraybottle 1 from the shelf 2."}
+{"id": "pick_two_obj_and_place-SprayBottle-None-Toilet-429/trial_T20190907_033843_707544#6", "delta_pred": "", "delta_gold": "You move from the shelf 2 to the toilet 1."}
+{"id": "pick_two_obj_and_place-SprayBottle-None-Toilet-429/trial_T20190907_033843_707544#7", "delta_pred": "", "delta_gold": "You put the spraybottle 1 on the toilet 1."}
+{"id": "pick_two_obj_and_place-TissueBox-None-Toilet-426/trial_T20190909_044602_338962#0", "delta_pred": "", "delta_gold": "You move to the countertop 1."}
+{"id": "pick_two_obj_and_place-TissueBox-None-Toilet-426/trial_T20190909_044602_338962#1", "delta_pred": "", "delta_gold": "You pick up the tissuebox 2 from the countertop 1."}
+{"id": "pick_two_obj_and_place-TissueBox-None-Toilet-426/trial_T20190909_044602_338962#2", "delta_pred": "", "delta_gold": "You move from the countertop 1 to the toilet 1."}
+{"id": "pick_two_obj_and_place-TissueBox-None-Toilet-426/trial_T20190909_044602_338962#3", "delta_pred": "", "delta_gold": "You put the tissuebox 2 on the toilet 1."}
+{"id": "pick_two_obj_and_place-TissueBox-None-Toilet-426/trial_T20190909_044602_338962#4", "delta_pred": "", "delta_gold": "You move from the toilet 1 to the countertop 1."}
+{"id": "pick_two_obj_and_place-TissueBox-None-Toilet-426/trial_T20190909_044602_338962#5", "delta_pred": "", "delta_gold": "You pick up the tissuebox 3 from the countertop 1."}
+{"id": "pick_two_obj_and_place-TissueBox-None-Toilet-426/trial_T20190909_044602_338962#6", "delta_pred": "", "delta_gold": "You move from the countertop 1 to the toilet 1."}
+{"id": "pick_two_obj_and_place-TissueBox-None-Toilet-426/trial_T20190909_044602_338962#7", "delta_pred": "", "delta_gold": "You put the tissuebox 3 on the toilet 1."}
+{"id": "pick_two_obj_and_place-ToiletPaper-None-Drawer-423/trial_T20190907_111251_461099#0", "delta_pred": "", "delta_gold": "You move to the toilet 1."}
+{"id": "pick_two_obj_and_place-ToiletPaper-None-Drawer-423/trial_T20190907_111251_461099#1", "delta_pred": "", "delta_gold": "You pick up the toiletpaper 2 from the toilet 1."}
+{"id": "pick_two_obj_and_place-ToiletPaper-None-Drawer-423/trial_T20190907_111251_461099#2", "delta_pred": "", "delta_gold": "You move from the toilet 1 to the drawer 2."}
+{"id": "pick_two_obj_and_place-ToiletPaper-None-Drawer-423/trial_T20190907_111251_461099#3", "delta_pred": "", "delta_gold": "You put the toiletpaper 2 in the drawer 2. The drawer 2 is now open."}
+{"id": "pick_two_obj_and_place-ToiletPaper-None-Drawer-423/trial_T20190907_111251_461099#4", "delta_pred": "", "delta_gold": "You move from the drawer 2 to the toilet 1."}
+{"id": "pick_two_obj_and_place-ToiletPaper-None-Drawer-423/trial_T20190907_111251_461099#5", "delta_pred": "", "delta_gold": "You pick up the toiletpaper 1 from the toilet 1."}
+{"id": "pick_two_obj_and_place-ToiletPaper-None-Drawer-423/trial_T20190907_111251_461099#6", "delta_pred": "", "delta_gold": "You move from the toilet 1 to the drawer 2."}
+{"id": "pick_two_obj_and_place-ToiletPaper-None-Drawer-423/trial_T20190907_111251_461099#7", "delta_pred": "", "delta_gold": "You put the toiletpaper 1 in the drawer 2."}
+{"id": "pick_two_obj_and_place-ToiletPaper-None-Toilet-408/trial_T20190909_080302_174780#0", "delta_pred": "", "delta_gold": "You move to the toiletpaperhanger 1."}
+{"id": "pick_two_obj_and_place-ToiletPaper-None-Toilet-408/trial_T20190909_080302_174780#1", "delta_pred": "", "delta_gold": "You pick up the toiletpaper 4 from the toiletpaperhanger 1."}
+{"id": "pick_two_obj_and_place-ToiletPaper-None-Toilet-408/trial_T20190909_080302_174780#2", "delta_pred": "", "delta_gold": "You move from the toiletpaperhanger 1 to the toilet 1."}
+{"id": "pick_two_obj_and_place-ToiletPaper-None-Toilet-408/trial_T20190909_080302_174780#3", "delta_pred": "", "delta_gold": "You put the toiletpaper 4 on the toilet 1."}
+{"id": "pick_two_obj_and_place-ToiletPaper-None-Toilet-408/trial_T20190909_080302_174780#4", "delta_pred": "", "delta_gold": "You move from the toilet 1 to the cabinet 1."}
+{"id": "pick_two_obj_and_place-ToiletPaper-None-Toilet-408/trial_T20190909_080302_174780#5", "delta_pred": "", "delta_gold": "You pick up the toiletpaper 2 from the cabinet 1. The cabinet 1 is now open."}
+{"id": "pick_two_obj_and_place-ToiletPaper-None-Toilet-408/trial_T20190909_080302_174780#6", "delta_pred": "", "delta_gold": "You move from the cabinet 1 to the toilet 1."}
+{"id": "pick_two_obj_and_place-ToiletPaper-None-Toilet-408/trial_T20190909_080302_174780#7", "delta_pred": "", "delta_gold": "You put the toiletpaper 2 on the toilet 1."}
+{"id": "pick_two_obj_and_place-Vase-None-Desk-204/trial_T20190906_181531_703961#0", "delta_pred": "", "delta_gold": "You move to the shelf 1."}
+{"id": "pick_two_obj_and_place-Vase-None-Desk-204/trial_T20190906_181531_703961#1", "delta_pred": "", "delta_gold": "You pick up the vase 2 from the shelf 1."}
+{"id": "pick_two_obj_and_place-Vase-None-Desk-204/trial_T20190906_181531_703961#2", "delta_pred": "", "delta_gold": "You move from the shelf 1 to the desk 1."}
+{"id": "pick_two_obj_and_place-Vase-None-Desk-204/trial_T20190906_181531_703961#3", "delta_pred": "", "delta_gold": "You put the vase 2 on the desk 1."}
+{"id": "pick_two_obj_and_place-Vase-None-Desk-204/trial_T20190906_181531_703961#4", "delta_pred": "", "delta_gold": "You move from the desk 1 to the tvstand 1."}
+{"id": "pick_two_obj_and_place-Vase-None-Desk-204/trial_T20190906_181531_703961#5", "delta_pred": "", "delta_gold": "You pick up the vase 4 from the tvstand 1."}
+{"id": "pick_two_obj_and_place-Vase-None-Desk-204/trial_T20190906_181531_703961#6", "delta_pred": "", "delta_gold": "You move from the tvstand 1 to the desk 1."}
+{"id": "pick_two_obj_and_place-Vase-None-Desk-204/trial_T20190906_181531_703961#7", "delta_pred": "", "delta_gold": "You put the vase 4 on the desk 1."}
+{"id": "pick_two_obj_and_place-Watch-None-Dresser-205/trial_T20190907_182211_592010#0", "delta_pred": "", "delta_gold": "You move to the diningtable 1."}
+{"id": "pick_two_obj_and_place-Watch-None-Dresser-205/trial_T20190907_182211_592010#1", "delta_pred": "", "delta_gold": "You pick up the watch 1 from the diningtable 1."}
+{"id": "pick_two_obj_and_place-Watch-None-Dresser-205/trial_T20190907_182211_592010#2", "delta_pred": "", "delta_gold": "You move from the diningtable 1 to the dresser 1."}
+{"id": "pick_two_obj_and_place-Watch-None-Dresser-205/trial_T20190907_182211_592010#3", "delta_pred": "", "delta_gold": "You put the watch 1 on the dresser 1."}
+{"id": "pick_two_obj_and_place-Watch-None-Dresser-205/trial_T20190907_182211_592010#4", "delta_pred": "", "delta_gold": "You move from the dresser 1 to the diningtable 1."}
+{"id": "pick_two_obj_and_place-Watch-None-Dresser-205/trial_T20190907_182211_592010#5", "delta_pred": "", "delta_gold": "You pick up the watch 2 from the diningtable 1."}
+{"id": "pick_two_obj_and_place-Watch-None-Dresser-205/trial_T20190907_182211_592010#6", "delta_pred": "", "delta_gold": "You move from the diningtable 1 to the dresser 1."}
+{"id": "pick_two_obj_and_place-Watch-None-Dresser-205/trial_T20190907_182211_592010#7", "delta_pred": "", "delta_gold": "You put the watch 2 on the dresser 1."}

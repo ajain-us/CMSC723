@@ -1,0 +1,5 @@
+dev: 320 Counter({'GotoLocation': 160, 'PickupObject': 87, 'PutObject': 73})
+v1/first/4     F1=0.523 nothing-changes=148/320 (57s) Goto=0.27 Pickup=0.93 Put=0.58
+v1/rich/7      F1=0.824 nothing-changes=17/320 (591s) Goto=0.78 Pickup=0.97 Put=0.75
+v2/first/4     F1=0.609 nothing-changes=110/320 (22s) Goto=0.33 Pickup=0.94 Put=0.82
+v2/rich/7      F1=0.713 nothing-changes=51/320 (31s) Goto=0.52 Pickup=0.96 Put=0.84

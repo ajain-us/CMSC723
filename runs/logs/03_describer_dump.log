@@ -1,0 +1,5 @@
+describer data: 23563 train frames, 892 val frames
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+trainable params: 35.70M
+wrote descriptions for valid_seen (892 frames)
+wrote descriptions for valid_unseen (867 frames)

@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "langwm"
+version = "0.1.0"
+description = "Language as Conditioning for World Models (CMSC 723 project)"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.2", "transformers>=4.45", "peft>=0.12", "numpy", "pillow", "pyyaml", "tqdm"]
+
+[project.optional-dependencies]
+data = ["alfworld>=0.4", "textworld[pddl]>=1.6.1"]
+llm = ["vllm>=0.6"]
+dev = ["pytest", "wandb"]
+
+[tool.setuptools.packages.find]
+include = ["langwm*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

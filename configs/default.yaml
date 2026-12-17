@@ -1,0 +1,88 @@
+# Default config for the real ALFRED + ALFWorld pipeline.
+# Override anything from the command line, e.g.  predictor.cond_mode=action  train.device=cuda:1
+
+paths:
+  alfworld_root: ~/.cache/alfworld/json_2.1.1    # from `alfworld-download`
+  images_root: data/alfred/full_2.1.0            # ALFRED full dataset (raw_images/)
+  transitions: data/transitions                  # output of 01_build_transitions.py
+  latents: data/latents/dinov2-small             # output of 02_cache_latents.py
+  describer_out: runs/describer
+  reasoner_out: runs/reasoner
+  predictor_out: runs/predictor
+  eval_out: runs/eval
+
+data:
+  splits: [train, valid_seen, valid_unseen]
+  train_split: train
+  val_split: valid_seen
+  test_splits: [valid_seen, valid_unseen]
+
+encoder:                      # frozen
+  name: facebook/dinov2-small # 16x16=256 patches x 384 dims at 224px (DINO-WM uses DINOv2 patches too)
+  image_size: 224
+  tiny: false
+  batch_size: 64
+
+describer:                    # trained: z_t -> scene text
+  lm: Qwen/Qwen2.5-0.5B
+  tiny: false
+  lm_train: lora              # lora | full | frozen
+  lora_r: 16
+  n_queries: 32
+  resampler_layers: 2
+  max_text_len: 128
+  lr: 2.0e-4
+  epochs: 5
+  batch_size: 32
+  eval_gen_batches: 4
+  dump: true                  # write descriptions_<split>.jsonl for the Reasoner
+
+reasoner:                     # frozen LLM: (s_t, a_t) -> delta_t
+  backend: oracle             # oracle | none | hf | vllm
+  model: Qwen/Qwen2.5-7B-Instruct
+  state_source: gold          # gold | describer | global (text-only world model)
+  n_shots: 4
+  max_new_tokens: 64
+  temperature: 0.0
+  batch_size: 16
+  prompt: v1                  # v1 | v2 (system prompt, see langwm/models/reasoner.py)
+  shots: first                # first | rich (few-shot selection)
+  run_suffix: ''              # appended to the run dir <backend>_<state_source>
+  save_hidden: false          # true -> also dump hidden states (ThinkJEPA-style baseline, hf only)
+
+delta_encoder:                # trained: delta text -> c_t
+  backend: hf                 # hf | bow
+  model: sentence-transformers/all-MiniLM-L6-v2
+  finetune: false
+  d_cond: 256
+
+predictor:                    # trained: (z_t, a_t, c_t) -> z_hat_{t+1}
+  cond_mode: action+delta     # action | action+delta | delta | action+hidden
+  delta_source: gold          # gold | reasoner | none
+  reasoner_run: runs/reasoner/oracle_gold
+  run_name: null
+  d_model: 384
+  depth: 6
+  heads: 6
+  mlp_ratio: 4.0
+  dropout: 0.0
+  loss: mse                   # mse | smooth_l1 | mse+cos
+  lr: 3.0e-4
+  weight_decay: 0.05
+  epochs: 30
+  batch_size: 64
+
+eval:
+  describer_probe_max: 512
+
+train:
+  seed: 0
+  device: auto
+  num_workers: 4
+  amp: true
+  log_every: 50
+
+wandb:
+  enabled: false
+  project: langwm
+  entity: null
