@@ -1,0 +1,85 @@
+predictor data: 20114 train / 758 val transitions
+[action-delta_gold_bow] trainable params: 16.60M
+step=100 time=26.8000 train_loss=3.2595 lr=0.0002
+step=200 time=33.9000 train_loss=3.2698 lr=0.0003
+step=300 time=40.6000 train_loss=3.3340 lr=0.0003
+step=314 time=56.4000 epoch=0 val_mse=3.0771 val_cos=0.6767 val_copy_mse=4.6151 val_rank=3.6135 val_r@1=0.0449 val_gain_mse=0.3333
+step=400 time=73.8000 train_loss=2.9399 lr=0.0003
+step=500 time=79.8000 train_loss=2.6604 lr=0.0003
+step=600 time=85.2000 train_loss=3.1112 lr=0.0003
+step=628 time=98.0000 epoch=1 val_mse=2.5436 val_cos=0.7259 val_copy_mse=4.6151 val_rank=2.5818 val_r@1=0.0739 val_gain_mse=0.4489
+step=700 time=114.1000 train_loss=2.3094 lr=0.0003
+step=800 time=119.7000 train_loss=2.4333 lr=0.0003
+step=900 time=124.7000 train_loss=2.6434 lr=0.0003
+step=942 time=137.1000 epoch=2 val_mse=2.3338 val_cos=0.7492 val_copy_mse=4.6151 val_rank=1.9723 val_r@1=0.2084 val_gain_mse=0.4943
+step=1000 time=151.3000 train_loss=2.3558 lr=0.0003
+step=1100 time=156.5000 train_loss=2.0955 lr=0.0003
+step=1200 time=162.1000 train_loss=2.1549 lr=0.0003
+step=1256 time=176.1000 epoch=3 val_mse=2.2242 val_cos=0.7629 val_copy_mse=4.6151 val_rank=1.6900 val_r@1=0.3259 val_gain_mse=0.5181
+step=1300 time=189.6000 train_loss=2.1949 lr=0.0003
+step=1400 time=194.7000 train_loss=2.0706 lr=0.0003
+step=1500 time=200.2000 train_loss=1.7758 lr=0.0003
+step=1570 time=213.9000 epoch=4 val_mse=2.1490 val_cos=0.7719 val_copy_mse=4.6151 val_rank=1.4815 val_r@1=0.4142 val_gain_mse=0.5344
+step=1600 time=227.2000 train_loss=2.1205 lr=0.0003
+step=1700 time=232.5000 train_loss=2.1865 lr=0.0002
+step=1800 time=238.0000 train_loss=2.0370 lr=0.0002
+step=1884 time=252.6000 epoch=5 val_mse=2.1046 val_cos=0.7774 val_copy_mse=4.6151 val_rank=1.2797 val_r@1=0.4670 val_gain_mse=0.5440
+step=1900 time=265.1000 train_loss=1.7974 lr=0.0002
+step=2000 time=270.4000 train_loss=1.9840 lr=0.0002
+step=2100 time=276.4000 train_loss=1.7354 lr=0.0002
+step=2198 time=293.5000 epoch=6 val_mse=2.0769 val_cos=0.7808 val_copy_mse=4.6151 val_rank=1.2058 val_r@1=0.4947 val_gain_mse=0.5500
+step=2200 time=305.0000 train_loss=1.8775 lr=0.0002
+step=2300 time=310.5000 train_loss=2.0100 lr=0.0002
+step=2400 time=316.4000 train_loss=1.7076 lr=0.0002
+step=2500 time=322.1000 train_loss=1.9281 lr=0.0002
+step=2512 time=334.4000 epoch=7 val_mse=2.0580 val_cos=0.7834 val_copy_mse=4.6151 val_rank=1.1939 val_r@1=0.5515 val_gain_mse=0.5541
+step=2600 time=351.0000 train_loss=1.5715 lr=0.0002
+step=2700 time=357.6000 train_loss=1.9269 lr=0.0002
+step=2800 time=363.2000 train_loss=1.8151 lr=0.0002
+step=2826 time=375.7000 epoch=8 val_mse=2.0322 val_cos=0.7864 val_copy_mse=4.6151 val_rank=1.0633 val_r@1=0.5871 val_gain_mse=0.5597
+step=2900 time=391.5000 train_loss=2.0861 lr=0.0002
+step=3000 time=397.3000 train_loss=1.6964 lr=0.0002
+step=3100 time=402.6000 train_loss=1.7590 lr=0.0002
+step=3140 time=415.6000 epoch=9 val_mse=2.0256 val_cos=0.7878 val_copy_mse=4.6151 val_rank=1.1253 val_r@1=0.5884 val_gain_mse=0.5611
+step=3200 time=430.1000 train_loss=1.7590 lr=0.0001
+step=3300 time=435.3000 train_loss=1.4178 lr=0.0001
+step=3400 time=440.8000 train_loss=1.7909 lr=0.0001
+step=3454 time=453.7000 epoch=10 val_mse=2.0116 val_cos=0.7893 val_copy_mse=4.6151 val_rank=1.1240 val_r@1=0.5937 val_gain_mse=0.5641
+step=3500 time=467.3000 train_loss=1.6486 lr=0.0001
+step=3600 time=472.5000 train_loss=1.4952 lr=0.0001
+step=3700 time=478.0000 train_loss=1.6577 lr=0.0001
+step=3768 time=491.5000 epoch=11 val_mse=2.0046 val_cos=0.7905 val_copy_mse=4.6151 val_rank=1.0950 val_r@1=0.6069 val_gain_mse=0.5656
+step=3800 time=504.5000 train_loss=1.7881 lr=0.0001
+step=3900 time=509.7000 train_loss=1.4538 lr=0.0001
+step=4000 time=515.3000 train_loss=1.5666 lr=0.0001
+step=4082 time=529.8000 epoch=12 val_mse=2.0004 val_cos=0.7910 val_copy_mse=4.6151 val_rank=1.0145 val_r@1=0.6108 val_gain_mse=0.5665
+step=4100 time=542.1000 train_loss=1.4728 lr=0.0001
+step=4200 time=547.3000 train_loss=1.5996 lr=0.0001
+step=4300 time=552.8000 train_loss=1.5086 lr=0.0001
+step=4396 time=567.6000 epoch=13 val_mse=1.9971 val_cos=0.7916 val_copy_mse=4.6151 val_rank=1.0620 val_r@1=0.6029 val_gain_mse=0.5673
+step=4400 time=579.0000 train_loss=1.2834 lr=0.0001
+step=4500 time=584.0000 train_loss=1.6649 lr=0.0001
+step=4600 time=589.3000 train_loss=1.6750 lr=0.0000
+step=4700 time=594.3000 train_loss=1.4635 lr=0.0000
+step=4710 time=604.7000 epoch=14 val_mse=1.9999 val_cos=0.7917 val_copy_mse=4.6151 val_rank=1.0369 val_r@1=0.6201 val_gain_mse=0.5667
+step=4800 time=620.5000 train_loss=1.6837 lr=0.0000
+step=4900 time=626.1000 train_loss=1.7452 lr=0.0000
+step=5000 time=631.2000 train_loss=1.7011 lr=0.0000
+step=5024 time=642.6000 epoch=15 val_mse=2.0008 val_cos=0.7917 val_copy_mse=4.6151 val_rank=1.0383 val_r@1=0.6187 val_gain_mse=0.5665
+step=5100 time=657.5000 train_loss=1.4481 lr=0.0000
+step=5200 time=662.8000 train_loss=1.5558 lr=0.0000
+step=5300 time=667.7000 train_loss=1.5174 lr=0.0000
+step=5338 time=679.4000 epoch=16 val_mse=2.0014 val_cos=0.7917 val_copy_mse=4.6151 val_rank=1.0383 val_r@1=0.6187 val_gain_mse=0.5663
+step=5400 time=693.7000 train_loss=1.5807 lr=0.0000
+step=5500 time=699.7000 train_loss=1.6284 lr=0.0000
+step=5600 time=705.2000 train_loss=1.5171 lr=0.0000
+step=5652 time=718.4000 epoch=17 val_mse=2.0028 val_cos=0.7917 val_copy_mse=4.6151 val_rank=1.0303 val_r@1=0.6187 val_gain_mse=0.5660
+step=5700 time=732.5000 train_loss=1.5412 lr=0.0000
+step=5800 time=737.6000 train_loss=1.5895 lr=0.0000
+step=5900 time=743.1000 train_loss=1.5984 lr=0.0000
+step=5966 time=756.8000 epoch=18 val_mse=2.0042 val_cos=0.7916 val_copy_mse=4.6151 val_rank=1.0277 val_r@1=0.6187 val_gain_mse=0.5657
+step=6000 time=769.9000 train_loss=1.6072 lr=0.0000
+step=6100 time=775.0000 train_loss=1.5319 lr=0.0000
+step=6200 time=780.5000 train_loss=1.5541 lr=0.0000
+step=6280 time=795.0000 epoch=19 val_mse=2.0045 val_cos=0.7916 val_copy_mse=4.6151 val_rank=1.0211 val_r@1=0.6187 val_gain_mse=0.5657
+best val mse 1.99705 -> runs/predictor\action-delta_gold_bow/predictor.pt

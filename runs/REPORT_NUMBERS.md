@@ -92,20 +92,44 @@ Per-action F1, hf_gold_shots-first4 on valid_seen: CleanObject 0.50, CoolObject 
 | action-delta_gold@hf_gold_shots-first4 | +0.212 | -0.062 | +0.427 | +0.278 | +0.432 | +0.376 | +0.070 |
 | action-delta_gold@hf_describer_shots-first4 | +0.203 | +0.015 | +0.426 | +0.135 | +0.361 | +0.377 | +0.050 |
 
+## Ablation: bag-of-words delta encoder (delta_encoder.backend=bow)
+
+From `runs/eval_bow/`. One seed unless the run name says otherwise.
+
+| run | split | MSE | copy MSE | gain vs copy | cos | R@1 | gain (nav) | gain (interact) | probe F1 (pred / true z) |
+|---|---|---|---|---|---|---|---|---|---|
+| action-delta_gold_bow | valid_seen | 1.9971 | 4.6151 | +0.567 | 0.7916 | 0.603 | +0.576 | +0.526 | 0.376 / 0.400 |
+| action-delta_gold_bow | valid_unseen | 2.6206 | 4.5834 | +0.428 | 0.7188 | 0.272 | +0.433 | +0.396 | 0.269 / 0.226 |
+| action-delta_gold_bow@hf_gold | valid_seen | 2.0674 | 4.6151 | +0.552 | 0.7840 | 0.580 | +0.560 | +0.512 | 0.376 / 0.400 |
+| action-delta_gold_bow@hf_gold | valid_unseen | 2.6680 | 4.5834 | +0.418 | 0.7141 | 0.255 | +0.425 | +0.376 | 0.267 / 0.226 |
+| action-delta_gold_bow@hf_describer | valid_seen | 2.1094 | 4.6151 | +0.543 | 0.7799 | 0.557 | +0.559 | +0.463 | 0.375 / 0.400 |
+| action-delta_gold_bow@hf_describer | valid_unseen | 2.7122 | 4.5834 | +0.408 | 0.7095 | 0.226 | +0.423 | +0.319 | 0.265 / 0.226 |
+
+
 ## Second seed (train.seed=1) for the key comparison
 
-Results: `runs/eval_seed1/` (log `runs/logs/06_eval_seed1.log`). Describer probe not run for seed 1.
-Only these two models have two seeds; everything else above is one seed (seed 0).
+From `runs/eval_seed1/`. One seed unless the run name says otherwise.
 
-| run | split | seed 0 gain | seed 1 gain | mean | seed 0 R@1 | seed 1 R@1 | interact gain (s0 / s1) | nav gain (s0 / s1) |
+| run | split | MSE | copy MSE | gain vs copy | cos | R@1 | gain (nav) | gain (interact) |
 |---|---|---|---|---|---|---|---|---|
-| action_gold | valid_seen | +0.561 | +0.559 | +0.560 | 0.602 | 0.577 | +0.527 / +0.524 | +0.568 / +0.566 |
-| action-delta_gold | valid_seen | +0.568 | +0.566 | +0.567 | 0.617 | 0.603 | +0.530 / +0.527 | +0.576 / +0.574 |
-| action_gold | valid_unseen | +0.428 | +0.428 | +0.428 | 0.270 | 0.262 | +0.397 / +0.400 | +0.433 / +0.432 |
-| action-delta_gold | valid_unseen | +0.426 | +0.429 | +0.428 | 0.287 | 0.296 | +0.396 / +0.402 | +0.431 / +0.434 |
-| action-delta_gold@hf_gold | valid_seen | +0.565 | +0.564 | +0.565 | 0.617 | 0.604 | +0.522 / +0.521 | +0.574 / +0.573 |
-| action-delta_gold@hf_gold | valid_unseen | +0.425 | +0.430 | +0.428 | 0.284 | 0.289 | +0.384 / +0.395 | +0.432 / +0.435 |
-| action-delta_gold@hf_describer | valid_seen | +0.557 | +0.559 | +0.558 | 0.578 | 0.590 | +0.479 / +0.493 | +0.573 / +0.572 |
-| action-delta_gold@hf_describer | valid_unseen | +0.418 | +0.425 | +0.422 | 0.243 | 0.280 | +0.342 / +0.365 | +0.430 / +0.434 |
+| action_gold_seed1 | valid_seen | 2.0340 | 4.6151 | +0.559 | 0.7872 | 0.577 | +0.566 | +0.524 |
+| action_gold_seed1 | valid_unseen | 2.6234 | 4.5834 | +0.428 | 0.7181 | 0.262 | +0.432 | +0.400 |
+| action-delta_gold_seed1 | valid_seen | 2.0015 | 4.6151 | +0.566 | 0.7910 | 0.603 | +0.574 | +0.527 |
+| action-delta_gold_seed1 | valid_unseen | 2.6160 | 4.5834 | +0.429 | 0.7191 | 0.296 | +0.434 | +0.402 |
+| action-delta_gold_seed1@hf_gold | valid_seen | 2.0123 | 4.6151 | +0.564 | 0.7895 | 0.604 | +0.573 | +0.521 |
+| action-delta_gold_seed1@hf_gold | valid_unseen | 2.6142 | 4.5834 | +0.430 | 0.7189 | 0.289 | +0.435 | +0.395 |
+| action-delta_gold_seed1@hf_describer | valid_seen | 2.0371 | 4.6151 | +0.559 | 0.7869 | 0.590 | +0.572 | +0.493 |
+| action-delta_gold_seed1@hf_describer | valid_unseen | 2.6365 | 4.5834 | +0.425 | 0.7164 | 0.280 | +0.434 | +0.365 |
 
-(This section was appended by hand; rerunning `07_collect_results.py` regenerates the file without it.)
+Side by side (gain vs copy; interact / nav gain):
+
+| run | split | seed 0 | seed 1 | mean | interact s0 / s1 | nav s0 / s1 |
+|---|---|---|---|---|---|---|
+| action_gold | valid_seen | +0.561 | +0.559 | +0.560 | +0.527 / +0.524 | +0.568 / +0.566 |
+| action_gold | valid_unseen | +0.428 | +0.428 | +0.428 | +0.397 / +0.400 | +0.433 / +0.432 |
+| action-delta_gold | valid_seen | +0.568 | +0.566 | +0.567 | +0.530 / +0.527 | +0.576 / +0.574 |
+| action-delta_gold | valid_unseen | +0.426 | +0.429 | +0.428 | +0.396 / +0.402 | +0.431 / +0.434 |
+| action-delta_gold@hf_gold | valid_seen | +0.565 | +0.564 | +0.565 | +0.522 / +0.521 | +0.574 / +0.573 |
+| action-delta_gold@hf_gold | valid_unseen | +0.425 | +0.430 | +0.427 | +0.384 / +0.395 | +0.432 / +0.435 |
+| action-delta_gold@hf_describer | valid_seen | +0.557 | +0.559 | +0.558 | +0.479 / +0.493 | +0.573 / +0.572 |
+| action-delta_gold@hf_describer | valid_unseen | +0.418 | +0.425 | +0.421 | +0.342 / +0.365 | +0.430 / +0.434 |

@@ -63,3 +63,21 @@ No experimental settings (models, epochs, batch sizes, prompts, metrics) were ch
 - **Pipeline order.** Predictors were trained while the final Reasoner runs were in progress (they only
   use gold / empty deltas), via `run_all.ps1 -From predictors -To predictors` (new `-To` option).
 - **Extra: second seed** (`train.seed=1`) for `action_gold` and `action-delta_gold`, as suggested in the handoff; eval in `runs/eval_seed1/` without the Describer probe.
+- **Extra: bag-of-words delta encoder ablation** (`delta_encoder.backend=bow`), run
+  `action-delta_gold_bow`; eval in `runs/eval_bow/` (with the Describer probe).
+
+## Exact commands for runs not in `run_all.ps1` (inside `.venv`, from the repo root)
+
+```
+set PYTHONUTF8=1
+python scripts/03_train_describer.py --config configs/rtx5080.yaml --dump_only valid_seen valid_unseen --gen_batch_size 64
+python scripts/04_run_reasoner.py --config configs/rtx5080.yaml reasoner.state_source=global reasoner.n_shots=4 reasoner.shots=first reasoner.run_suffix=_shots-first4 "data.splits=[valid_seen,valid_unseen]"
+  (the hf_gold_shots-first4 / hf_describer_shots-first4 runs are the original run_all.ps1 runs with
+   n_shots=4 shots=first, renamed)
+python scripts/05_train_predictor.py --config configs/rtx5080.yaml predictor.cond_mode=action train.seed=1 predictor.run_name=action_gold_seed1
+python scripts/05_train_predictor.py --config configs/rtx5080.yaml predictor.cond_mode=action+delta train.seed=1 predictor.run_name=action-delta_gold_seed1
+python scripts/06_evaluate.py --config configs/rtx5080.yaml --runs runs/predictor/action_gold_seed1 runs/predictor/action-delta_gold_seed1 runs/predictor/action-delta_gold_seed1::runs/reasoner/hf_gold runs/predictor/action-delta_gold_seed1::runs/reasoner/hf_describer --set paths.eval_out=runs/eval_seed1
+python scripts/05_train_predictor.py --config configs/rtx5080.yaml predictor.cond_mode=action+delta delta_encoder.backend=bow predictor.run_name=action-delta_gold_bow
+python scripts/06_evaluate.py --config configs/rtx5080.yaml --describer_probe --runs runs/predictor/action-delta_gold_bow runs/predictor/action-delta_gold_bow::runs/reasoner/hf_gold runs/predictor/action-delta_gold_bow::runs/reasoner/hf_describer --set paths.eval_out=runs/eval_bow
+python scripts/07_collect_results.py --config configs/rtx5080.yaml
+```

@@ -98,6 +98,33 @@ def main():
             out.append(f"| {name} | " + " | ".join(
                 f"{r['by_action'].get(a, {}).get('gain_mse', float('nan')):+.3f}" for a in acts) + " |")
 
+    # extra evaluations written to sibling folders (e.g. runs/eval_seed1, runs/eval_bow)
+    extra_titles = {"eval_seed1": "Second seed (train.seed=1) for the key comparison",
+                    "eval_bow": "Ablation: bag-of-words delta encoder (delta_encoder.backend=bow)"}
+    eval_parent = os.path.dirname(os.path.normpath(P.eval_out))
+    for d in sorted(glob.glob(os.path.join(eval_parent, "eval_*", "results.md"))):
+        name = os.path.basename(os.path.dirname(d))
+        out.append(f"\n## {extra_titles.get(name, name)}\n")
+        out.append(f"From `runs/{name}/`. One seed unless the run name says otherwise.\n")
+        out.append(open(d, encoding="utf-8").read())
+        if name == "eval_seed1" and os.path.exists(rj):
+            s0 = json.load(open(rj))
+            s1 = json.load(open(os.path.join(os.path.dirname(d), "results.json")))
+            out.append("Side by side (gain vs copy; interact / nav gain):\n")
+            out.append("| run | split | seed 0 | seed 1 | mean | interact s0 / s1 | nav s0 / s1 |\n"
+                       "|---|---|---|---|---|---|---|")
+            for n1, per1 in s1.items():
+                n0 = n1.replace("_seed1", "")
+                for split, r1 in per1.items():
+                    r0 = s0.get(n0, {}).get(split)
+                    if not r0:
+                        continue
+                    g0, g1 = r0["all"]["gain_mse"], r1["all"]["gain_mse"]
+                    t0, t1 = r0["by_type"], r1["by_type"]
+                    out.append(f"| {n0} | {split} | {g0:+.3f} | {g1:+.3f} | {(g0 + g1) / 2:+.3f} | "
+                               f"{t0['interact']['gain_mse']:+.3f} / {t1['interact']['gain_mse']:+.3f} | "
+                               f"{t0['nav']['gain_mse']:+.3f} / {t1['nav']['gain_mse']:+.3f} |")
+
     path = os.path.join(os.path.dirname(P.predictor_out.rstrip("/\\")), "REPORT_NUMBERS.md")
     open(path, "w").write("\n".join(out) + "\n")
     print("\n".join(out))
